@@ -1,0 +1,15 @@
+# Keep private source material outside the repository.
+# Exclude local overrides and work directories.
+/.local/
+/private/
+*.local
+*.local.*
+.env
+.env.*
+
+# Local runs and evaluation outputs.
+/artifacts/
+*.log
+
+# Operating system metadata.
+.DS_Store
