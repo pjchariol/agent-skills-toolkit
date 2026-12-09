@@ -24,3 +24,24 @@ et la prise en main avant un changement prévu.
 Les exemples et les scénarios de test publics utilisent des données fictives
 ou anonymisées. Conservez les prompts d’origine, les paramètres personnels et
 les transcriptions brutes des évaluations hors du dépôt.
+
+## Exécuter les vérifications localement
+
+Depuis la racine du dépôt, crée un environnement virtuel avec Python 3.11
+ou une version ultérieure, puis installe les dépendances des vérifications.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r scripts/requirements-checks.txt
+```
+
+Lance les mêmes vérifications que GitHub Actions avant de faire un commit.
+
+```sh
+.venv/bin/python -B scripts/check.py
+```
+
+La commande valide les métadonnées des skills, les cibles des liens Markdown
+locaux et les liens entre les README bilingues. Elle exécute aussi les tests
+unitaires du projet fictif. Le guide d’évaluation décrit les essais de
+comportement dans Codex.

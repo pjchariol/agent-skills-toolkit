@@ -24,3 +24,23 @@ orientation before a planned change.
 Public examples and test cases use fictional or sanitized material.
 Keep source prompts, personal settings, and raw evaluation transcripts outside
 the repository.
+
+## Run the checks locally
+
+From the repository root, create a virtual environment with Python 3.11 or later
+and install the check dependencies.
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r scripts/requirements-checks.txt
+```
+
+Run the same checks as GitHub Actions before committing.
+
+```sh
+.venv/bin/python -B scripts/check.py
+```
+
+The checks validate skill metadata, local Markdown link targets and bilingual
+README links, and run the fictional project's unit tests. Use the evaluation
+guide for Codex behavior trials.
