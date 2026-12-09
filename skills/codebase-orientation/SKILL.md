@@ -49,6 +49,11 @@ point, the key components and files to follow, and relevant tests when
 available. Include open questions that materially affect the user's next step.
 Keep any incidental issues brief and continue the orientation.
 
+If the user expects to change a feature, point to the likely edit location and
+the callers or downstream components it could affect. Identify the contract or
+invariant to preserve and the specific tests to consult, if available. Flag any
+impact that still depends on an unverified assumption.
+
 When the user's goal includes learning or independent navigation, offer one
 concrete check, such as finding the entry point of a second feature or predicting
 which component handles a change in input. Use their response to decide what
