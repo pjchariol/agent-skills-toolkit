@@ -9,7 +9,7 @@ Le projet étudie comment transformer des méthodes de travail récurrentes en
 skills aux responsabilités claires, charger les ressources complémentaires au
 besoin et évaluer leur comportement sur des assistants compatibles.
 
-## Pilote actuel
+## Pilotes actuels
 
 [Codebase Orientation](skills/codebase-orientation/SKILL.md) aide à comprendre
 une base de code inconnue. La skill présente les composants pertinents, suit
@@ -20,6 +20,12 @@ Le [guide d’évaluation](evals/codebase-orientation/README.fr.md) explique com
 essayer le pilote avec Codex CLI. Il comprend un projet fictif et des scénarios
 sur la sélection automatique en français et en anglais, la modification seule
 et la prise en main avant un changement prévu.
+
+[Debugging](skills/debugging/SKILL.md) aide à analyser un comportement
+inattendu, à départager des hypothèses et à vérifier une correction proposée.
+Son [guide d’évaluation](evals/debugging/README.fr.md) utilise une régression
+dans l’ordre de traitement pour tester le diagnostic en français et en anglais
+et vérifier la sélection entre les deux skills.
 
 Les exemples et les scénarios de test publics utilisent des données fictives
 ou anonymisées. Conservez les prompts d’origine, les paramètres personnels et

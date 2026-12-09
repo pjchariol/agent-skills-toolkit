@@ -9,7 +9,7 @@ The project explores how to turn repeatable methods into skills with clear
 responsibilities, load supporting material when needed, and evaluate how those
 skills behave across compatible assistants.
 
-## Current pilot
+## Current pilots
 
 [Codebase Orientation](skills/codebase-orientation/SKILL.md) helps developers
 understand an unfamiliar codebase. It maps the relevant components, traces a
@@ -20,6 +20,11 @@ The [evaluation guide](evals/codebase-orientation/README.md) explains how to
 try the pilot with Codex CLI. It includes a fictional project and cases for
 automatic selection in French and English, an edit-only request, and
 orientation before a planned change.
+
+[Debugging](skills/debugging/SKILL.md) helps investigate unexpected behavior,
+check competing explanations, and verify a proposed fix. Its
+[evaluation guide](evals/debugging/README.md) uses an ordering regression to
+test diagnosis in French and English and checks routing between the two skills.
 
 Public examples and test cases use fictional or sanitized material.
 Keep source prompts, personal settings, and raw evaluation transcripts outside

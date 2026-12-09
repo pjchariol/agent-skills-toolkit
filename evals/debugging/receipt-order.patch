@@ -1,0 +1,8 @@
+diff --git a/dispatch.py b/dispatch.py
+--- a/dispatch.py
++++ b/dispatch.py
+@@ -8,3 +8,3 @@
+ def process_next(pending, receipts):
+     if pending:
+-        receipts.append(f"Receipt for {pending.pop(0)}")
++        receipts.append(f"Receipt for {pending.pop()}")
