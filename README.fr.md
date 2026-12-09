@@ -9,14 +9,18 @@ Le projet étudie comment transformer des méthodes de travail récurrentes en
 skills aux responsabilités claires, charger les ressources complémentaires au
 besoin et évaluer leur comportement sur des assistants compatibles.
 
-## État du projet
+## Pilote actuel
 
-Le projet est en phase de conception initiale. Le pilote envisagé aidera un
-assistant à comprendre une base de code qu’il découvre et à expliquer ses
-observations en s’appuyant sur des éléments du dépôt. Les skills et leurs
-instructions d’installation seront ajoutées après la réalisation et les tests
-du pilote.
+[Codebase Orientation](skills/codebase-orientation/SKILL.md) aide à comprendre
+une base de code inconnue. La skill présente les composants pertinents, suit
+un flux représentatif dans le code et fournit un guide pour s’y retrouver.
+L’exploration se fait en lecture seule par défaut.
 
-Les exemples et les scénarios de test publics utiliseront des données fictives
+Le [guide d’évaluation](evals/codebase-orientation/README.fr.md) explique comment
+essayer le pilote avec Codex CLI. Il comprend un projet fictif et des scénarios
+sur la sélection automatique en français et en anglais, la modification seule
+et la prise en main avant un changement prévu.
+
+Les exemples et les scénarios de test publics utilisent des données fictives
 ou anonymisées. Conservez les prompts d’origine, les paramètres personnels et
 les transcriptions brutes des évaluations hors du dépôt.
