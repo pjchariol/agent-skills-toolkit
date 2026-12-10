@@ -31,6 +31,9 @@ change and reports actionable findings. Its
 [evaluation guide](evals/code-review/README.md) checks whether the reviewer can
 distinguish an introduced regression from a pre-existing issue.
 
+The [skill composition evaluation](evals/skill-composition/README.md) checks
+how the skills are selected when a request combines multiple tasks.
+
 Public examples and test cases use fictional or sanitized material.
 Keep source prompts, personal settings, and raw evaluation transcripts outside
 the repository.

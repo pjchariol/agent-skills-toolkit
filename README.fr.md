@@ -32,6 +32,9 @@ attendu et présente des constats exploitables. Son
 [guide d’évaluation](evals/code-review/README.fr.md) vérifie si la relecture
 distingue une régression introduite d’un problème préexistant.
 
+L’[évaluation de la combinaison des skills](evals/skill-composition/README.fr.md)
+examine leur sélection lorsqu’une demande réunit plusieurs tâches.
+
 Les exemples et les scénarios de test publics utilisent des données fictives
 ou anonymisées. Conservez les prompts d’origine, les paramètres personnels et
 les transcriptions brutes des évaluations hors du dépôt.
