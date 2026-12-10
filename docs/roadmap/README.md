@@ -6,7 +6,7 @@ The [skill catalog](../../README.md#skill-catalog) shows the skills available
 today. This roadmap lists proposals. Names and priorities may change as the
 workflows and evaluation cases become clearer.
 
-## Learning pilot
+## Learning pilots
 
 [`guided-exercise-solving`](../../skills/guided-exercise-solving/SKILL.md)
 helps learners make progress through hints and feedback. Its
@@ -14,12 +14,17 @@ helps learners make progress through hints and feedback. Its
 assistant identifies a useful next step while leaving the solution to the
 learner.
 
+[`concept-explanation`](../../skills/concept-explanation/SKILL.md) helps
+learners connect an idea to its mechanism and conditions. Its
+[evaluation](../../evals/concept-explanation/README.md) checks whether the
+assistant explains an amortized bound and asks a useful transfer question.
+
 ## Other candidates
 
 | Category | Examples under consideration |
 | --- | --- |
 | Studies | Exam preparation and academic projects |
-| Learning | Learning a technology and explaining a complex concept |
+| Learning | Learning a technology |
 | Software engineering | Testing strategy, Git collaboration, and technical documentation |
 | Systems and infrastructure | System configuration, home labs, and deployment |
 | Innovation and project management | Idea validation, prototyping, and project planning |

@@ -6,7 +6,7 @@ Le [catalogue](../../README.fr.md#catalogue-des-skills) présente les skills
 disponibles. Cette feuille de route rassemble des propositions. Les noms et
 les priorités pourront évoluer au fil de l’analyse et des essais.
 
-## Pilote d’apprentissage
+## Pilotes d’apprentissage
 
 [`guided-exercise-solving`](../../skills/guided-exercise-solving/SKILL.md)
 aide une personne à avancer dans un exercice grâce à des indices et des retours
@@ -14,12 +14,18 @@ sur ses tentatives. Son [évaluation](../../evals/guided-exercise-solving/README
 vérifie si l’assistant propose une prochaine étape utile en laissant le soin
 de trouver la solution à la personne qui apprend.
 
+[`concept-explanation`](../../skills/concept-explanation/SKILL.md) relie un
+concept à son mécanisme et à ses conditions d’application. Son
+[évaluation](../../evals/concept-explanation/README.fr.md) vérifie si
+l’assistant explique une borne amortie et pose une question qui permet de
+réutiliser le principe.
+
 ## Autres pistes
 
 | Catégorie | Exemples à l’étude |
 | --- | --- |
 | Études | Préparation d’examen et réalisation de projets universitaires |
-| Apprentissage | Apprentissage d’une technologie et explication d’un concept complexe |
+| Apprentissage | Apprentissage d’une technologie |
 | Génie logiciel | Stratégie de tests, collaboration avec Git et documentation technique |
 | Systèmes et infrastructures | Configuration de systèmes, labos personnels et déploiement |
 | Innovation et gestion de projets | Validation d’idées, prototypage et planification de projets |

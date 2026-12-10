@@ -16,6 +16,7 @@ Le [guide d’installation](docs/installation/README.fr.md) présente la marche
 
 | Catégorie | Skill | Usage | Évaluation |
 | --- | --- | --- | --- |
+| Apprentissage | [`concept-explanation`](skills/concept-explanation/SKILL.md) | Comprendre comment un concept fonctionne, quand il s’applique et comment le réutiliser dans une autre situation. | [Coût amorti d’un ajout](evals/concept-explanation/README.fr.md) |
 | Apprentissage | [`guided-exercise-solving`](skills/guided-exercise-solving/SKILL.md) | Recevoir un indice ciblé ou un retour sur une tentative, puis trouver soi-même la prochaine étape. | [Indices et retour sur une tentative](evals/guided-exercise-solving/README.fr.md) |
 | Génie logiciel | [`codebase-orientation`](skills/codebase-orientation/SKILL.md) | Cartographier une base de code inconnue, suivre une fonctionnalité et s’y retrouver ensuite. L’exploration se fait en lecture seule par défaut. | [Prise en main d’un dépôt](evals/codebase-orientation/README.fr.md) |
 | Génie logiciel | [`debugging`](skills/debugging/SKILL.md) | Analyser un comportement inattendu, départager les hypothèses et vérifier une correction. | [Régression dans l’ordre des reçus](evals/debugging/README.fr.md) |
@@ -24,7 +25,7 @@ Le [guide d’installation](docs/installation/README.fr.md) présente la marche
 Chaque guide d’évaluation propose des scénarios en français et en anglais
 qu’on peut rejouer dans Codex CLI.
 
-La [feuille de route](docs/roadmap/README.fr.md) présente le pilote
+La [feuille de route](docs/roadmap/README.fr.md) présente les pilotes
 d’apprentissage et les autres pistes à l’étude.
 
 L’[évaluation de la combinaison des skills](evals/skill-composition/README.fr.md)
