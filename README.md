@@ -23,6 +23,9 @@ steps and compatibility status.
 Each evaluation guide includes cases in French and English that can be
 replayed in Codex CLI.
 
+The [roadmap](docs/roadmap/README.md) describes the next proposed pilot and
+other skills under consideration.
+
 The [skill composition evaluation](evals/skill-composition/README.md) checks
 how the skills are selected when a request combines multiple tasks.
 

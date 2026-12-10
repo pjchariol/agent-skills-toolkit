@@ -23,6 +23,9 @@ Le [guide d’installation](docs/installation/README.fr.md) présente la marche
 Chaque guide d’évaluation propose des scénarios en français et en anglais
 qu’on peut rejouer dans Codex CLI.
 
+La [feuille de route](docs/roadmap/README.fr.md) présente le prochain pilote
+proposé et les autres pistes à l’étude.
+
 L’[évaluation de la combinaison des skills](evals/skill-composition/README.fr.md)
 examine leur sélection lorsqu’une demande réunit plusieurs tâches.
 
