@@ -12,28 +12,16 @@ besoin et évaluer leur comportement sur des assistants compatibles.
 Le [guide d’installation](docs/installation/README.fr.md) présente la marche
 à suivre et l’état de compatibilité pour chaque assistant.
 
-## Pilotes actuels
+## Catalogue des skills
 
-[Codebase Orientation](skills/codebase-orientation/SKILL.md) aide à comprendre
-une base de code inconnue. La skill présente les composants pertinents, suit
-un flux représentatif dans le code et fournit un guide pour s’y retrouver.
-L’exploration se fait en lecture seule par défaut.
+| Catégorie | Skill | Usage | Évaluation |
+| --- | --- | --- | --- |
+| Génie logiciel | [`codebase-orientation`](skills/codebase-orientation/SKILL.md) | Cartographier une base de code inconnue, suivre une fonctionnalité et s’y retrouver ensuite. L’exploration se fait en lecture seule par défaut. | [Prise en main d’un dépôt](evals/codebase-orientation/README.fr.md) |
+| Génie logiciel | [`debugging`](skills/debugging/SKILL.md) | Analyser un comportement inattendu, départager les hypothèses et vérifier une correction. | [Régression dans l’ordre des reçus](evals/debugging/README.fr.md) |
+| Génie logiciel | [`code-review`](skills/code-review/SKILL.md) | Relire un diff en fonction du changement attendu et distinguer les régressions introduites des défauts préexistants. | [Relecture d’un diff](evals/code-review/README.fr.md) |
 
-Le [guide d’évaluation](evals/codebase-orientation/README.fr.md) explique comment
-essayer le pilote avec Codex CLI. Il comprend un projet fictif et des scénarios
-sur la sélection automatique en français et en anglais, la modification seule
-et la prise en main avant un changement prévu.
-
-[Debugging](skills/debugging/SKILL.md) aide à analyser un comportement
-inattendu, à départager des hypothèses et à vérifier une correction proposée.
-Son [guide d’évaluation](evals/debugging/README.fr.md) utilise une régression
-dans l’ordre de traitement pour tester le diagnostic en français et en anglais
-et vérifier la sélection entre les deux skills.
-
-[Code Review](skills/code-review/SKILL.md) évalue un diff à partir du changement
-attendu et présente des constats exploitables. Son
-[guide d’évaluation](evals/code-review/README.fr.md) vérifie si la relecture
-distingue une régression introduite d’un problème préexistant.
+Chaque guide d’évaluation propose des scénarios en français et en anglais
+qu’on peut rejouer dans Codex CLI.
 
 L’[évaluation de la combinaison des skills](evals/skill-composition/README.fr.md)
 examine leur sélection lorsqu’une demande réunit plusieurs tâches.

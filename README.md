@@ -12,27 +12,16 @@ skills behave across compatible assistants.
 See the [installation guide](docs/installation/README.md) for product-specific
 steps and compatibility status.
 
-## Current pilots
+## Skill catalog
 
-[Codebase Orientation](skills/codebase-orientation/SKILL.md) helps developers
-understand an unfamiliar codebase. It maps the relevant components, traces a
-representative flow through the source, and leaves a guide for navigating the
-code. Exploration is read-only by default.
+| Category | Skill | Use it to | Evaluation |
+| --- | --- | --- | --- |
+| Software engineering | [`codebase-orientation`](skills/codebase-orientation/SKILL.md) | Map an unfamiliar codebase, trace a feature, and find your way back to the code. Exploration is read-only by default. | [Repository walkthrough](evals/codebase-orientation/README.md) |
+| Software engineering | [`debugging`](skills/debugging/SKILL.md) | Investigate unexpected behavior, test competing explanations, and verify a fix. | [Receipt ordering regression](evals/debugging/README.md) |
+| Software engineering | [`code-review`](skills/code-review/SKILL.md) | Review a diff against its intended change and distinguish introduced regressions from pre-existing issues. | [Diff review](evals/code-review/README.md) |
 
-The [evaluation guide](evals/codebase-orientation/README.md) explains how to
-try the pilot with Codex CLI. It includes a fictional project and cases for
-automatic selection in French and English, an edit-only request, and
-orientation before a planned change.
-
-[Debugging](skills/debugging/SKILL.md) helps investigate unexpected behavior,
-check competing explanations, and verify a proposed fix. Its
-[evaluation guide](evals/debugging/README.md) uses an ordering regression to
-test diagnosis in French and English and checks routing between the two skills.
-
-[Code Review](skills/code-review/SKILL.md) evaluates a diff against the intended
-change and reports actionable findings. Its
-[evaluation guide](evals/code-review/README.md) checks whether the reviewer can
-distinguish an introduced regression from a pre-existing issue.
+Each evaluation guide includes cases in French and English that can be
+replayed in Codex CLI.
 
 The [skill composition evaluation](evals/skill-composition/README.md) checks
 how the skills are selected when a request combines multiple tasks.
