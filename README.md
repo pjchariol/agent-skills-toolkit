@@ -26,6 +26,11 @@ check competing explanations, and verify a proposed fix. Its
 [evaluation guide](evals/debugging/README.md) uses an ordering regression to
 test diagnosis in French and English and checks routing between the two skills.
 
+[Code Review](skills/code-review/SKILL.md) evaluates a diff against the intended
+change and reports actionable findings. Its
+[evaluation guide](evals/code-review/README.md) checks whether the reviewer can
+distinguish an introduced regression from a pre-existing issue.
+
 Public examples and test cases use fictional or sanitized material.
 Keep source prompts, personal settings, and raw evaluation transcripts outside
 the repository.

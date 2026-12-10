@@ -27,6 +27,11 @@ Son [guide d’évaluation](evals/debugging/README.fr.md) utilise une régressio
 dans l’ordre de traitement pour tester le diagnostic en français et en anglais
 et vérifier la sélection entre les deux skills.
 
+[Code Review](skills/code-review/SKILL.md) évalue un diff à partir du changement
+attendu et présente des constats exploitables. Son
+[guide d’évaluation](evals/code-review/README.fr.md) vérifie si la relecture
+distingue une régression introduite d’un problème préexistant.
+
 Les exemples et les scénarios de test publics utilisent des données fictives
 ou anonymisées. Conservez les prompts d’origine, les paramètres personnels et
 les transcriptions brutes des évaluations hors du dépôt.

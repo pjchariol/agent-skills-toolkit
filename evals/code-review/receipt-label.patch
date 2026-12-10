@@ -1,0 +1,18 @@
+diff --git a/dispatch.py b/dispatch.py
+--- a/dispatch.py
++++ b/dispatch.py
+@@ -8,3 +8,4 @@
+ def process_next(pending, receipts):
+     if pending:
+-        receipts.append(f"Receipt for {pending.pop(0)}")
++        parcel_id = pending.pop(0).replace("-", "")
++        receipts.append(f"Parcel received: {parcel_id}")
+diff --git a/test_dispatch.py b/test_dispatch.py
+--- a/test_dispatch.py
++++ b/test_dispatch.py
+@@ -16,4 +16,4 @@
+         process_next(pending, receipts)
+-        self.assertEqual(receipts, ["Receipt for AB12"])
++        self.assertEqual(receipts, ["Parcel received: AB12"])
+
+     def test_empty_label_is_rejected_without_changing_state(self):
