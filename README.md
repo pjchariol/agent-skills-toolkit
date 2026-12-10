@@ -16,6 +16,8 @@ steps and compatibility status.
 
 | Category | Skill | Use it to | Evaluation |
 | --- | --- | --- | --- |
+| Studies | [`exam-preparation`](skills/exam-preparation/SKILL.md) | Plan revision and practice under the actual exam rules. | [Exam with an allowed reference sheet](evals/academic-workflows/README.md#1-prepare-for-an-exam-with-an-allowed-reference-sheet) |
+| Studies | [`academic-project`](skills/academic-project/SKILL.md) | Turn a coursework brief and rubric into milestones and acceptance checks. | [Coursework project plan](evals/academic-workflows/README.md#2-plan-a-coursework-project) |
 | Learning | [`concept-explanation`](skills/concept-explanation/SKILL.md) | Understand how a concept works, when it applies, and how to use it in a different situation. | [Amortized cost of an append](evals/concept-explanation/README.md) |
 | Learning | [`guided-exercise-solving`](skills/guided-exercise-solving/SKILL.md) | Get a focused hint or feedback on an attempt and work out the next step yourself. | [Hints and feedback](evals/guided-exercise-solving/README.md) |
 | Learning | [`knowledge-management`](skills/knowledge-management/SKILL.md) | Organize course materials into reusable notes with their sources and open questions. | [Conflicting course notes](evals/learning-workflows/README.md#2-organize-conflicting-course-notes) |
@@ -23,11 +25,12 @@ steps and compatibility status.
 | Software engineering | [`codebase-orientation`](skills/codebase-orientation/SKILL.md) | Map an unfamiliar codebase, trace a feature, and find your way back to the code. Exploration is read-only by default. | [Repository walkthrough](evals/codebase-orientation/README.md) |
 | Software engineering | [`debugging`](skills/debugging/SKILL.md) | Investigate unexpected behavior, test competing explanations, and verify a fix. | [Receipt ordering regression](evals/debugging/README.md) |
 | Software engineering | [`code-review`](skills/code-review/SKILL.md) | Review a diff against its intended change and distinguish introduced regressions from pre-existing issues. | [Diff review](evals/code-review/README.md) |
+| Innovation and project management | [`presentation-preparation`](skills/presentation-preparation/SKILL.md) | Plan and rehearse a talk or demo around the audience and time limit. | [Short oral demo](evals/academic-workflows/README.md#3-prepare-a-short-oral-demo) |
 
 Each evaluation guide includes cases in French and English that can be
 replayed in Codex CLI.
 
-The [roadmap](docs/roadmap/README.md) describes the learning pilots and other
+The [roadmap](docs/roadmap/README.md) describes the pilots and other
 skills under consideration.
 
 The [skill composition evaluation](evals/skill-composition/README.md) checks

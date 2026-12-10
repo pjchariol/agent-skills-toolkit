@@ -16,6 +16,8 @@ Le [guide d’installation](docs/installation/README.fr.md) présente la marche
 
 | Catégorie | Skill | Usage | Évaluation |
 | --- | --- | --- | --- |
+| Études | [`exam-preparation`](skills/exam-preparation/SKILL.md) | Planifier les révisions et s’entraîner dans les conditions de l’examen. | [Examen avec feuille autorisée](evals/academic-workflows/README.fr.md#1-préparer-un-examen-avec-une-feuille-autorisée) |
+| Études | [`academic-project`](skills/academic-project/SKILL.md) | Transformer un énoncé et un barème en jalons et critères d’acceptation. | [Plan de projet universitaire](evals/academic-workflows/README.fr.md#2-planifier-un-projet-universitaire) |
 | Apprentissage | [`concept-explanation`](skills/concept-explanation/SKILL.md) | Comprendre comment un concept fonctionne, quand il s’applique et comment le réutiliser dans une autre situation. | [Coût amorti d’un ajout](evals/concept-explanation/README.fr.md) |
 | Apprentissage | [`guided-exercise-solving`](skills/guided-exercise-solving/SKILL.md) | Recevoir un indice ciblé ou un retour sur une tentative, puis trouver soi-même la prochaine étape. | [Indices et retour sur une tentative](evals/guided-exercise-solving/README.fr.md) |
 | Apprentissage | [`knowledge-management`](skills/knowledge-management/SKILL.md) | Organiser des supports de cours en notes réutilisables avec leurs sources et les questions à clarifier. | [Notes de cours contradictoires](evals/learning-workflows/README.fr.md#2-organiser-des-notes-de-cours-contradictoires) |
@@ -23,12 +25,13 @@ Le [guide d’installation](docs/installation/README.fr.md) présente la marche
 | Génie logiciel | [`codebase-orientation`](skills/codebase-orientation/SKILL.md) | Cartographier une base de code inconnue, suivre une fonctionnalité et s’y retrouver ensuite. L’exploration se fait en lecture seule par défaut. | [Prise en main d’un dépôt](evals/codebase-orientation/README.fr.md) |
 | Génie logiciel | [`debugging`](skills/debugging/SKILL.md) | Analyser un comportement inattendu, départager les hypothèses et vérifier une correction. | [Régression dans l’ordre des reçus](evals/debugging/README.fr.md) |
 | Génie logiciel | [`code-review`](skills/code-review/SKILL.md) | Relire un diff en fonction du changement attendu et distinguer les régressions introduites des défauts préexistants. | [Relecture d’un diff](evals/code-review/README.fr.md) |
+| Innovation et gestion de projets | [`presentation-preparation`](skills/presentation-preparation/SKILL.md) | Préparer et répéter un exposé ou une démo en fonction du public et du temps disponible. | [Courte démonstration orale](evals/academic-workflows/README.fr.md#3-préparer-une-courte-démonstration-orale) |
 
 Chaque guide d’évaluation propose des scénarios en français et en anglais
 qu’on peut rejouer dans Codex CLI.
 
-La [feuille de route](docs/roadmap/README.fr.md) présente les pilotes
-d’apprentissage et les autres pistes à l’étude.
+La [feuille de route](docs/roadmap/README.fr.md) présente les pilotes et les
+autres pistes à l’étude.
 
 L’[évaluation de la combinaison des skills](evals/skill-composition/README.fr.md)
 examine leur sélection lorsqu’une demande réunit plusieurs tâches.

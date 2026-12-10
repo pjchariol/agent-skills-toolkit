@@ -26,11 +26,21 @@ organise les documents existants et conserve leurs sources.
 L’[évaluation commune](../../evals/learning-workflows/README.fr.md) vérifie que
 l’assistant choisit la méthode adaptée à chaque demande.
 
+## Pilotes pour les études et les présentations
+
+[`exam-preparation`](../../skills/exam-preparation/SKILL.md) planifie les
+révisions selon les règles de l’examen.
+[`academic-project`](../../skills/academic-project/SKILL.md) transforme un
+énoncé en jalons vérifiables.
+[`presentation-preparation`](../../skills/presentation-preparation/SKILL.md)
+structure un exposé en fonction du public et du temps disponible.
+L’[évaluation commune](../../evals/academic-workflows/README.fr.md) vérifie
+le résultat attendu pour chaque méthode.
+
 ## Autres pistes
 
 | Catégorie | Exemples à l’étude |
 | --- | --- |
-| Études | Préparation d’examen et réalisation de projets universitaires |
 | Génie logiciel | Stratégie de tests, collaboration avec Git et documentation technique |
 | Systèmes et infrastructures | Configuration de systèmes, labos personnels et déploiement |
 | Innovation et gestion de projets | Validation d’idées, prototypage et planification de projets |

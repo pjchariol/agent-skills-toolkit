@@ -25,11 +25,20 @@ organizes existing materials and keeps their sources visible. The
 [shared evaluation](../../evals/learning-workflows/README.md) checks whether
 the assistant selects the workflow that matches each request.
 
+## Academic and presentation pilots
+
+[`exam-preparation`](../../skills/exam-preparation/SKILL.md) plans revision
+within exam rules. [`academic-project`](../../skills/academic-project/SKILL.md)
+turns a coursework brief into verifiable milestones.
+[`presentation-preparation`](../../skills/presentation-preparation/SKILL.md)
+plans an oral presentation around its audience and timing. The
+[shared evaluation](../../evals/academic-workflows/README.md) checks the
+distinct outcome of each workflow.
+
 ## Other candidates
 
 | Category | Examples under consideration |
 | --- | --- |
-| Studies | Exam preparation and academic projects |
 | Software engineering | Testing strategy, Git collaboration, and technical documentation |
 | Systems and infrastructure | System configuration, home labs, and deployment |
 | Innovation and project management | Idea validation, prototyping, and project planning |
