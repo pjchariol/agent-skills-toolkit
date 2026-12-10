@@ -1,0 +1,62 @@
+# Installer une skill du Toolkit
+
+[Read in English](README.md)
+
+Choisis une skill dans [`skills/`](../../skills/). Les skills actuelles sont
+autonomes dans leur propre fichier `SKILL.md`. Suis les instructions pour ton
+assistant et fais un essai avec les [projets fictifs](../../evals/).
+
+## Codex CLI
+
+Dans le projet où tu veux utiliser la skill, copie son dossier dans
+`.agents/skills/`. Pour Codebase Orientation, le chemin obtenu est
+`.agents/skills/codebase-orientation/SKILL.md`. Vérifie si un dossier porte
+déjà ce nom avant de le copier.
+
+Démarre Codex dans ce projet. Invoque la skill avec `$codebase-orientation` ou
+soumets une demande adaptée, par exemple une présentation d’un dépôt que tu
+découvres. Le [guide d’évaluation](../../evals/codebase-orientation/README.fr.md)
+explique comment reproduire les essais dans la CLI.
+[Documentation OpenAI sur les skills](https://learn.chatgpt.com/docs/build-skills)
+
+## Claude Code
+
+Copie le dossier de la skill dans `.claude/skills/` du projet qui doit
+l’utiliser, puis démarre Claude Code dans ce projet. Vérifie que la skill
+locale apparaît dans `/skills`, puis essaie sa commande, par exemple
+`/codebase-orientation`. Claude Code fournit aussi une skill `/code-review`.
+Vérifie laquelle est chargée avant d’interpréter un essai de relecture.
+[Documentation Claude Code sur les skills](https://code.claude.com/docs/en/skills)
+
+## Claude
+
+Crée une archive ZIP avec le dossier de la skill à sa racine. Par exemple,
+depuis la racine du Toolkit, exécute les commandes suivantes.
+
+```sh
+skill_name=codebase-orientation
+skill_export="$(mktemp -d)"
+(cd skills && zip "$skill_export/$skill_name.zip" "$skill_name/SKILL.md")
+printf '%s\n' "$skill_export/$skill_name.zip"
+```
+
+Dans un compte où l’exécution du code est activée, téléverse l’archive et
+active la skill dans **Customize → Skills**. L’aide de Claude indique une
+limite de 200 caractères pour les descriptions des skills personnalisées.
+[Documentation Claude sur les skills personnalisées](https://support.claude.com/en/articles/12512198-how-to-create-custom-skills)
+
+## ChatGPT
+
+Dans un espace de travail admissible, ouvre **Skills → Add → Upload from your
+computer**. Suis les étapes de téléversement pour la skill choisie. La
+disponibilité et les permissions de téléversement dépendent du compte et des
+réglages de l’espace.
+[Documentation ChatGPT sur les skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)
+
+## État de compatibilité
+
+Le validateur du Toolkit vérifie la structure des trois skills selon le
+format Agent Skills. Les essais de comportement ont été réalisés dans Codex
+CLI. Les étapes pour Claude Code, Claude et ChatGPT s’appuient sur leur
+documentation officielle. Leur installation et leur comportement restent à
+vérifier sur ces trois produits.

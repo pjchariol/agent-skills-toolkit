@@ -9,6 +9,9 @@ The project explores how to turn repeatable methods into skills with clear
 responsibilities, load supporting material when needed, and evaluate how those
 skills behave across compatible assistants.
 
+See the [installation guide](docs/installation/README.md) for product-specific
+steps and compatibility status.
+
 ## Current pilots
 
 [Codebase Orientation](skills/codebase-orientation/SKILL.md) helps developers

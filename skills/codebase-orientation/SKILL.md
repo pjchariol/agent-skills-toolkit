@@ -1,6 +1,6 @@
 ---
 name: codebase-orientation
-description: Orient a developer in an unfamiliar or inherited codebase. Use for repository walkthroughs, onboarding, mapping an existing system, or tracing how an existing feature works. Avoid selecting this skill for requests solely to implement, debug, or review code.
+description: Map an unfamiliar or inherited codebase and trace its behavior. Use for onboarding, repository walkthroughs, or explaining existing features. Skip implementation, debugging, or review alone.
 ---
 
 # Codebase Orientation

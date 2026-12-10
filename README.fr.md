@@ -9,6 +9,9 @@ Le projet étudie comment transformer des méthodes de travail récurrentes en
 skills aux responsabilités claires, charger les ressources complémentaires au
 besoin et évaluer leur comportement sur des assistants compatibles.
 
+Le [guide d’installation](docs/installation/README.fr.md) présente la marche
+à suivre et l’état de compatibilité pour chaque assistant.
+
 ## Pilotes actuels
 
 [Codebase Orientation](skills/codebase-orientation/SKILL.md) aide à comprendre
