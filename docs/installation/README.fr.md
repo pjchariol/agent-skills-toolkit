@@ -55,7 +55,7 @@ réglages de l’espace.
 
 ## État de compatibilité
 
-Le validateur du Toolkit vérifie la structure des trois skills selon le
+Le validateur du Toolkit vérifie la structure des skills selon le
 format Agent Skills. Les essais de comportement ont été réalisés dans Codex
 CLI. Les étapes pour Claude Code, Claude et ChatGPT s’appuient sur leur
 documentation officielle. Leur installation et leur comportement restent à

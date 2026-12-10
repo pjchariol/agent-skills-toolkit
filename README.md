@@ -16,6 +16,7 @@ steps and compatibility status.
 
 | Category | Skill | Use it to | Evaluation |
 | --- | --- | --- | --- |
+| Learning | [`guided-exercise-solving`](skills/guided-exercise-solving/SKILL.md) | Get a focused hint or feedback on an attempt and work out the next step yourself. | [Hints and feedback](evals/guided-exercise-solving/README.md) |
 | Software engineering | [`codebase-orientation`](skills/codebase-orientation/SKILL.md) | Map an unfamiliar codebase, trace a feature, and find your way back to the code. Exploration is read-only by default. | [Repository walkthrough](evals/codebase-orientation/README.md) |
 | Software engineering | [`debugging`](skills/debugging/SKILL.md) | Investigate unexpected behavior, test competing explanations, and verify a fix. | [Receipt ordering regression](evals/debugging/README.md) |
 | Software engineering | [`code-review`](skills/code-review/SKILL.md) | Review a diff against its intended change and distinguish introduced regressions from pre-existing issues. | [Diff review](evals/code-review/README.md) |
@@ -23,8 +24,8 @@ steps and compatibility status.
 Each evaluation guide includes cases in French and English that can be
 replayed in Codex CLI.
 
-The [roadmap](docs/roadmap/README.md) describes the next proposed pilot and
-other skills under consideration.
+The [roadmap](docs/roadmap/README.md) describes the learning pilot and other
+skills under consideration.
 
 The [skill composition evaluation](evals/skill-composition/README.md) checks
 how the skills are selected when a request combines multiple tasks.

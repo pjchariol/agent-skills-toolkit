@@ -6,17 +6,13 @@ Le [catalogue](../../README.fr.md#catalogue-des-skills) présente les skills
 disponibles. Cette feuille de route rassemble des propositions. Les noms et
 les priorités pourront évoluer au fil de l’analyse et des essais.
 
-## Prochain pilote proposé
+## Pilote d’apprentissage
 
-`guided-exercise-solving` aiderait une personne à avancer dans un exercice
-grâce à des indices. Cette méthode d’apprentissage a un critère observable.
-Quand la personne demande un indice, l’assistant devrait l’aider à trouver
-la prochaine étape sans dévoiler la solution.
-
-On commencerait avec un exercice fictif et deux situations. Dans la première,
-la personne est bloquée et demande un indice. Dans la seconde, elle partage une
-tentative erronée et demande un retour. La réponse devrait tenir compte de son
-point de blocage et lui proposer une étape qu’elle peut essayer elle-même.
+[`guided-exercise-solving`](../../skills/guided-exercise-solving/SKILL.md)
+aide une personne à avancer dans un exercice grâce à des indices et des retours
+sur ses tentatives. Son [évaluation](../../evals/guided-exercise-solving/README.fr.md)
+vérifie si l’assistant propose une prochaine étape utile en laissant le soin
+de trouver la solution à la personne qui apprend.
 
 ## Autres pistes
 

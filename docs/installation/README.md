@@ -52,7 +52,7 @@ permissions depend on the account and workspace settings.
 
 ## Compatibility status
 
-The Toolkit's structural validator checks all three skills against the Agent
+The Toolkit's structural validator checks the skills against the Agent
 Skills format. Behavioral trials have been run in Codex CLI. The installation
 steps for Claude Code, Claude, and ChatGPT are based on their official
 documentation. Installation and behavior on those products still need to be

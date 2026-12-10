@@ -6,17 +6,13 @@ The [skill catalog](../../README.md#skill-catalog) shows the skills available
 today. This roadmap lists proposals. Names and priorities may change as the
 workflows and evaluation cases become clearer.
 
-## Proposed next pilot
+## Learning pilot
 
-`guided-exercise-solving` would help a learner make progress on an exercise
-through hints. It gives the Toolkit a learning workflow with a concrete
-evaluation criterion. When the learner asks for a hint, the assistant should
-identify the next useful step without revealing the solution.
-
-Start with a fictional exercise and two cases. In one, the learner is stuck
-and asks for a hint. In the other, the learner shares an incorrect attempt
-and asks for feedback. A useful answer should respond to where the learner
-is stuck and give them a step they can try independently.
+[`guided-exercise-solving`](../../skills/guided-exercise-solving/SKILL.md)
+helps learners make progress through hints and feedback. Its
+[evaluation](../../evals/guided-exercise-solving/README.md) checks whether the
+assistant identifies a useful next step while leaving the solution to the
+learner.
 
 ## Other candidates
 
