@@ -25,6 +25,9 @@ steps and compatibility status.
 | Software engineering | [`codebase-orientation`](skills/codebase-orientation/SKILL.md) | Map an unfamiliar codebase, trace a feature, and find your way back to the code. Exploration is read-only by default. | [Repository walkthrough](evals/codebase-orientation/README.md) |
 | Software engineering | [`debugging`](skills/debugging/SKILL.md) | Investigate unexpected behavior, test competing explanations, and verify a fix. | [Receipt ordering regression](evals/debugging/README.md) |
 | Software engineering | [`code-review`](skills/code-review/SKILL.md) | Review a diff against its intended change and distinguish introduced regressions from pre-existing issues. | [Diff review](evals/code-review/README.md) |
+| Software engineering | [`testing-strategy`](skills/testing-strategy/SKILL.md) | Choose tests based on risk and observable behavior. | [Test priorities](evals/software-quality/README.md#1-prioritize-tests) |
+| Software engineering | [`performance-optimization`](skills/performance-optimization/SKILL.md) | Measure a baseline, investigate bottlenecks, and compare changes under equivalent conditions. | [Performance measurement](evals/software-quality/README.md#2-measure-a-performance-problem) |
+| Software engineering | [`refactoring-modernization`](skills/refactoring-modernization/SKILL.md) | Improve existing code in reversible steps that preserve public contracts. | [Small refactor](evals/software-quality/README.md#3-plan-a-small-refactor) |
 | Innovation and project management | [`presentation-preparation`](skills/presentation-preparation/SKILL.md) | Plan and rehearse a talk or demo around the audience and time limit. | [Short oral demo](evals/academic-workflows/README.md#3-prepare-a-short-oral-demo) |
 
 Each evaluation guide includes cases in French and English that can be

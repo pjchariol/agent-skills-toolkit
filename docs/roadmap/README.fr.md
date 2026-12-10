@@ -37,11 +37,20 @@ structure un exposé en fonction du public et du temps disponible.
 L’[évaluation commune](../../evals/academic-workflows/README.fr.md) vérifie
 le résultat attendu pour chaque méthode.
 
+## Pilotes de qualité logicielle
+
+[`testing-strategy`](../../skills/testing-strategy/SKILL.md) priorise les
+vérifications selon les risques. [`performance-optimization`](../../skills/performance-optimization/SKILL.md)
+guide la comparaison de mesures. [`refactoring-modernization`](../../skills/refactoring-modernization/SKILL.md)
+aide à faire évoluer le code en préservant ses contrats.
+L’[évaluation commune](../../evals/software-quality/README.fr.md) vérifie
+ces trois résultats dans des demandes distinctes.
+
 ## Autres pistes
 
 | Catégorie | Exemples à l’étude |
 | --- | --- |
-| Génie logiciel | Stratégie de tests, collaboration avec Git et documentation technique |
+| Génie logiciel | Collaboration avec Git et documentation technique |
 | Systèmes et infrastructures | Configuration de systèmes, labos personnels et déploiement |
 | Innovation et gestion de projets | Validation d’idées, prototypage et planification de projets |
 | Carrière | Candidatures et entretiens techniques |

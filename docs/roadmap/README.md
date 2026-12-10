@@ -35,11 +35,20 @@ plans an oral presentation around its audience and timing. The
 [shared evaluation](../../evals/academic-workflows/README.md) checks the
 distinct outcome of each workflow.
 
+## Software quality pilots
+
+[`testing-strategy`](../../skills/testing-strategy/SKILL.md) prioritizes
+behavior checks by risk. [`performance-optimization`](../../skills/performance-optimization/SKILL.md)
+guides comparable measurements. [`refactoring-modernization`](../../skills/refactoring-modernization/SKILL.md)
+helps evolve existing code while preserving its contracts. The
+[shared evaluation](../../evals/software-quality/README.md) checks these
+three outcomes in separate requests.
+
 ## Other candidates
 
 | Category | Examples under consideration |
 | --- | --- |
-| Software engineering | Testing strategy, Git collaboration, and technical documentation |
+| Software engineering | Git collaboration and technical documentation |
 | Systems and infrastructure | System configuration, home labs, and deployment |
 | Innovation and project management | Idea validation, prototyping, and project planning |
 | Career | Job applications and technical interviews |
