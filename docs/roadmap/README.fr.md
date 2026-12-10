@@ -20,12 +20,17 @@ concept à son mécanisme et à ses conditions d’application. Son
 l’assistant explique une borne amortie et pose une question qui permet de
 réutiliser le principe.
 
+[`technology-learning`](../../skills/technology-learning/SKILL.md) planifie
+la pratique autour d’un objectif concret. [`knowledge-management`](../../skills/knowledge-management/SKILL.md)
+organise les documents existants et conserve leurs sources.
+L’[évaluation commune](../../evals/learning-workflows/README.fr.md) vérifie que
+l’assistant choisit la méthode adaptée à chaque demande.
+
 ## Autres pistes
 
 | Catégorie | Exemples à l’étude |
 | --- | --- |
 | Études | Préparation d’examen et réalisation de projets universitaires |
-| Apprentissage | Apprentissage d’une technologie |
 | Génie logiciel | Stratégie de tests, collaboration avec Git et documentation technique |
 | Systèmes et infrastructures | Configuration de systèmes, labos personnels et déploiement |
 | Innovation et gestion de projets | Validation d’idées, prototypage et planification de projets |

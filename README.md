@@ -18,6 +18,8 @@ steps and compatibility status.
 | --- | --- | --- | --- |
 | Learning | [`concept-explanation`](skills/concept-explanation/SKILL.md) | Understand how a concept works, when it applies, and how to use it in a different situation. | [Amortized cost of an append](evals/concept-explanation/README.md) |
 | Learning | [`guided-exercise-solving`](skills/guided-exercise-solving/SKILL.md) | Get a focused hint or feedback on an attempt and work out the next step yourself. | [Hints and feedback](evals/guided-exercise-solving/README.md) |
+| Learning | [`knowledge-management`](skills/knowledge-management/SKILL.md) | Organize course materials into reusable notes with their sources and open questions. | [Conflicting course notes](evals/learning-workflows/README.md#2-organize-conflicting-course-notes) |
+| Learning | [`technology-learning`](skills/technology-learning/SKILL.md) | Plan hands-on learning around a practical goal, with exercises and checkpoints. | [Hands-on learning plan](evals/learning-workflows/README.md#1-plan-hands-on-learning) |
 | Software engineering | [`codebase-orientation`](skills/codebase-orientation/SKILL.md) | Map an unfamiliar codebase, trace a feature, and find your way back to the code. Exploration is read-only by default. | [Repository walkthrough](evals/codebase-orientation/README.md) |
 | Software engineering | [`debugging`](skills/debugging/SKILL.md) | Investigate unexpected behavior, test competing explanations, and verify a fix. | [Receipt ordering regression](evals/debugging/README.md) |
 | Software engineering | [`code-review`](skills/code-review/SKILL.md) | Review a diff against its intended change and distinguish introduced regressions from pre-existing issues. | [Diff review](evals/code-review/README.md) |

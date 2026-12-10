@@ -19,12 +19,17 @@ learners connect an idea to its mechanism and conditions. Its
 [evaluation](../../evals/concept-explanation/README.md) checks whether the
 assistant explains an amortized bound and asks a useful transfer question.
 
+[`technology-learning`](../../skills/technology-learning/SKILL.md) plans
+practice toward a concrete goal. [`knowledge-management`](../../skills/knowledge-management/SKILL.md)
+organizes existing materials and keeps their sources visible. The
+[shared evaluation](../../evals/learning-workflows/README.md) checks whether
+the assistant selects the workflow that matches each request.
+
 ## Other candidates
 
 | Category | Examples under consideration |
 | --- | --- |
 | Studies | Exam preparation and academic projects |
-| Learning | Learning a technology |
 | Software engineering | Testing strategy, Git collaboration, and technical documentation |
 | Systems and infrastructure | System configuration, home labs, and deployment |
 | Innovation and project management | Idea validation, prototyping, and project planning |
