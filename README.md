@@ -28,6 +28,9 @@ steps and compatibility status.
 | Software engineering | [`testing-strategy`](skills/testing-strategy/SKILL.md) | Choose tests based on risk and observable behavior. | [Test priorities](evals/software-quality/README.md#1-prioritize-tests) |
 | Software engineering | [`performance-optimization`](skills/performance-optimization/SKILL.md) | Measure a baseline, investigate bottlenecks, and compare changes under equivalent conditions. | [Performance measurement](evals/software-quality/README.md#2-measure-a-performance-problem) |
 | Software engineering | [`refactoring-modernization`](skills/refactoring-modernization/SKILL.md) | Improve existing code in reversible steps that preserve public contracts. | [Small refactor](evals/software-quality/README.md#3-plan-a-small-refactor) |
+| Software engineering | [`requirements-engineering`](skills/requirements-engineering/SKILL.md) | Clarify needs and write observable acceptance criteria. | [Clarify requirements](evals/software-design/README.md#1-clarify-requirements) |
+| Software engineering | [`software-architecture`](skills/software-architecture/SKILL.md) | Compare design options and validate the decision against representative flows. | [Choose an architecture](evals/software-design/README.md#2-choose-an-architecture) |
+| Software engineering | [`technical-documentation`](skills/technical-documentation/SKILL.md) | Write guides grounded in the project's behavior and the reader's goal. | [Draft a quickstart](evals/software-design/README.md#3-draft-a-quickstart-from-evidence) |
 | Innovation and project management | [`presentation-preparation`](skills/presentation-preparation/SKILL.md) | Plan and rehearse a talk or demo around the audience and time limit. | [Short oral demo](evals/academic-workflows/README.md#3-prepare-a-short-oral-demo) |
 
 Each evaluation guide includes cases in French and English that can be

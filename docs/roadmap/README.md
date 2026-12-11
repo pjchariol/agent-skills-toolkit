@@ -44,11 +44,21 @@ helps evolve existing code while preserving its contracts. The
 [shared evaluation](../../evals/software-quality/README.md) checks these
 three outcomes in separate requests.
 
+## Software design pilots
+
+[`requirements-engineering`](../../skills/requirements-engineering/SKILL.md)
+makes needs testable. [`software-architecture`](../../skills/software-architecture/SKILL.md)
+compares designs against those needs.
+[`technical-documentation`](../../skills/technical-documentation/SKILL.md)
+describes the system using the available evidence. The
+[shared evaluation](../../evals/software-design/README.md) checks how each
+skill handles a distinct request.
+
 ## Other candidates
 
 | Category | Examples under consideration |
 | --- | --- |
-| Software engineering | Git collaboration and technical documentation |
+| Software engineering | Git collaboration |
 | Systems and infrastructure | System configuration, home labs, and deployment |
 | Innovation and project management | Idea validation, prototyping, and project planning |
 | Career | Job applications and technical interviews |

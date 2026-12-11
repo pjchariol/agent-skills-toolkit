@@ -46,11 +46,22 @@ aide à faire évoluer le code en préservant ses contrats.
 L’[évaluation commune](../../evals/software-quality/README.fr.md) vérifie
 ces trois résultats dans des demandes distinctes.
 
+## Pilotes de conception logicielle
+
+[`requirements-engineering`](../../skills/requirements-engineering/SKILL.md)
+rend les besoins vérifiables.
+[`software-architecture`](../../skills/software-architecture/SKILL.md)
+compare des conceptions à partir de ces besoins.
+[`technical-documentation`](../../skills/technical-documentation/SKILL.md)
+décrit le système à partir des éléments disponibles.
+L’[évaluation commune](../../evals/software-design/README.fr.md) vérifie le
+résultat de chaque skill sur une demande distincte.
+
 ## Autres pistes
 
 | Catégorie | Exemples à l’étude |
 | --- | --- |
-| Génie logiciel | Collaboration avec Git et documentation technique |
+| Génie logiciel | Collaboration avec Git |
 | Systèmes et infrastructures | Configuration de systèmes, labos personnels et déploiement |
 | Innovation et gestion de projets | Validation d’idées, prototypage et planification de projets |
 | Carrière | Candidatures et entretiens techniques |
