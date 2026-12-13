@@ -1,6 +1,6 @@
 ---
 name: data-modeling
-description: Model business data using entities, relationships, identities, and invariants. Use to translate domain rules into a conceptual or logical model and validate it on representative cases.
+description: Create or revise a conceptual or logical business data model with entities, relationships, identities, and cardinalities. Use when the requested outcome is a domain model or when the business rules themselves need modeling. Skip migration-only requests where the rule is already given.
 ---
 
 # Data Modeling

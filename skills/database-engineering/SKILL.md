@@ -1,6 +1,6 @@
 ---
 name: database-engineering
-description: Design or evolve a database using real data invariants and workload. Use for schema changes, database constraints, transactions, indexes, and compatible migrations.
+description: Design, operate, or migrate a database. Use for implementing a known invariant on stored data, schema changes, constraints, transactions, indexes, and rollout or backfill plans. Skip conceptual or logical domain modeling alone.
 ---
 
 # Database Engineering
