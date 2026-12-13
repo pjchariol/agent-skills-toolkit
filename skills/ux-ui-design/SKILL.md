@@ -8,6 +8,9 @@ description: Design or review a user interface from user needs and tasks. Use fo
 Identify the user, task, context, and observable outcome. Separate observed
 user needs from design assumptions.
 
+Read [interaction states](references/interaction-states-and-evaluation.md)
+for forms, asynchronous tasks, accessibility reviews, or assistant interfaces.
+
 - Map the shortest useful path through the task and the decisions the user
   must make. Include relevant empty, loading, error, and success states.
   Keep visible copy and actions tied to a user need.

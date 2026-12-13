@@ -18,6 +18,10 @@ the system needs to preserve and the questions it must answer.
 - Distinguish current state from historical facts. Define what can be
   changed, what must remain attributable, and what happens on deletion.
 
+Read [identity and history](references/identity-and-history.md) when business
+rules involve time, optional relationships, or records that must remain
+attributable after changes.
+
 ## Validate the model
 
 Sketch the conceptual model before choosing storage or implementation

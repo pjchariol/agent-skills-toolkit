@@ -20,6 +20,9 @@ design or implementation.
   dependencies. State which requests are proposed or deferred when their
   priority has yet to be agreed.
 
+Read [conflicts and acceptance](references/conflicts-and-acceptance.md) for
+disputed requirements, quality targets, or changes that affect approved scope.
+
 ## Make requirements verifiable
 
 1. Express each requirement as an observable outcome and include relevant

@@ -19,6 +19,10 @@ from the current system, constraints, and observable contracts.
 - Add or propose characterization checks where coverage is thin. Verify the
   behavior before the first change and retain representative edge cases.
 
+Read [characterization and cutover](references/characterization-and-cutover.md)
+for code with thin test coverage or a migration that requires old and new paths
+to coexist.
+
 ## Plan small, reversible steps
 
 1. Choose a small step that improves the design or removes a migration

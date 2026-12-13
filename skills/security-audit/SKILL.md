@@ -18,6 +18,9 @@ Keep the audit within the authorized artifacts and scope.
    shows the control works. Prioritize according to impact and
    exposure. State what remains to verify.
 
+Read [control review and response](references/defensive-controls-and-secret-response.md)
+for access-boundary reviews or suspected credential exposure.
+
 Keep verification focused on code inspection, configuration review, or safe
 tests of the intended control. Exclude exploit construction, attack
 replication, and autonomous offensive activity from the workflow.

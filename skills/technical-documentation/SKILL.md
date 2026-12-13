@@ -20,6 +20,10 @@ able to do after reading.
 - Use safe, generic examples and omit private paths, credentials, or other
   sensitive data from shareable material.
 
+Read [documentation by reader task](references/documentation-by-reader-task.md)
+for a documentation set, an interface reference, or material maintained in
+multiple languages.
+
 ## Write and verify
 
 1. Choose the format that supports the reader's task. A quickstart should

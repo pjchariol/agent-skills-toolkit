@@ -19,6 +19,9 @@ constraints. Identify the engine and version where they affect the plan.
   or workload. Identify effects on writes, concurrency, and application
   compatibility. Qualify benefits that have yet to be measured.
 
+Read [migration integrity](references/compatible-migrations-and-integrity.md)
+for staged schema changes, backfills, or constraints on existing data.
+
 ## Plan the migration
 
 Choose a sequence that keeps active readers and writers compatible. When
