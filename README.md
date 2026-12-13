@@ -35,6 +35,9 @@ steps and compatibility status.
 | Innovation and project management | [`idea-validation`](skills/idea-validation/SKILL.md) | Assess early evidence and choose which assumption to verify first. | [Validate an idea](evals/innovation-workflows/README.md#1-validate-an-idea) |
 | Innovation and project management | [`product-prototyping`](skills/product-prototyping/SKILL.md) | Scope a prototype around an assumption and define how to interpret its trial. | [Scope a prototype](evals/innovation-workflows/README.md#2-scope-a-prototype) |
 | Innovation and project management | [`project-management`](skills/project-management/SKILL.md) | Plan delivery around milestones, owners, dependencies, and risks. | [Plan delivery](evals/innovation-workflows/README.md#3-plan-delivery) |
+| Career | [`job-application`](skills/job-application/SKILL.md) | Analyze a posting and tailor application materials from verified experience. | [Tailor a candidacy](evals/career-workflows/README.md#1-tailor-a-candidacy) |
+| Career | [`technical-interview`](skills/technical-interview/SKILL.md) | Practise technical questions and get feedback in coaching or simulation. | [Start a mock interview](evals/career-workflows/README.md#2-start-a-mock-interview) |
+| Career | [`career-planning`](skills/career-planning/SKILL.md) | Prioritize skill gaps and plan milestones that demonstrate progress. | [Plan career development](evals/career-workflows/README.md#3-plan-career-development) |
 
 Each evaluation guide includes cases in French and English that can be
 replayed in Codex CLI.

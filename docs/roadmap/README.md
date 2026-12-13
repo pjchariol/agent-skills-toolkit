@@ -65,13 +65,23 @@ delivery around commitments and dependencies. The
 [shared evaluation](../../evals/innovation-workflows/README.md) compares
 those tasks on the same fictional project.
 
+## Career pilots
+
+[`job-application`](../../skills/job-application/SKILL.md) fits an
+application to the role using evidence.
+[`technical-interview`](../../skills/technical-interview/SKILL.md) prepares
+targeted practice and mock interviews.
+[`career-planning`](../../skills/career-planning/SKILL.md) turns skill gaps
+into demonstrable milestones. The
+[shared evaluation](../../evals/career-workflows/README.md) covers the three
+workflows with fictional profiles.
+
 ## Other candidates
 
 | Category | Examples under consideration |
 | --- | --- |
 | Software engineering | Git collaboration |
 | Systems and infrastructure | System configuration, home labs, and deployment |
-| Career | Job applications and technical interviews |
 | Research and decision-making | Source verification and structured comparisons |
 | Artificial intelligence | Prompt design, agent engineering, and AI evaluation |
 | Finance | Personal budgeting and understanding investment concepts |

@@ -68,13 +68,23 @@ la livraison autour des engagements et des dépendances.
 L’[évaluation commune](../../evals/innovation-workflows/README.fr.md) compare
 ces tâches sur le même projet fictif.
 
+## Pilotes de développement professionnel
+
+[`job-application`](../../skills/job-application/SKILL.md) adapte la
+candidature à partir de faits vérifiables.
+[`technical-interview`](../../skills/technical-interview/SKILL.md) prépare
+des exercices ciblés et des simulations.
+[`career-planning`](../../skills/career-planning/SKILL.md) traduit les
+compétences à acquérir en jalons démontrables.
+L’[évaluation commune](../../evals/career-workflows/README.fr.md) utilise des
+profils fictifs pour couvrir les trois méthodes.
+
 ## Autres pistes
 
 | Catégorie | Exemples à l’étude |
 | --- | --- |
 | Génie logiciel | Collaboration avec Git |
 | Systèmes et infrastructures | Configuration de systèmes, labos personnels et déploiement |
-| Carrière | Candidatures et entretiens techniques |
 | Recherche et prise de décision | Vérification des sources et comparaison structurée |
 | Intelligence artificielle | Conception de prompts, ingénierie des agents et évaluation de l’IA |
 | Finance | Budget personnel et compréhension des notions d’investissement |

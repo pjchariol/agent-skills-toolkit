@@ -35,6 +35,9 @@ Le [guide d’installation](docs/installation/README.fr.md) présente la marche
 | Innovation et gestion de projets | [`idea-validation`](skills/idea-validation/SKILL.md) | Examiner les premières preuves et choisir quelle hypothèse vérifier en priorité. | [Validation d’une idée](evals/innovation-workflows/README.fr.md#1-valider-une-idée) |
 | Innovation et gestion de projets | [`product-prototyping`](skills/product-prototyping/SKILL.md) | Cadrer un prototype autour d’une hypothèse et définir comment interpréter l’essai. | [Cadrage d’un prototype](evals/innovation-workflows/README.fr.md#2-cadrer-un-prototype) |
 | Innovation et gestion de projets | [`project-management`](skills/project-management/SKILL.md) | Planifier une livraison à partir des jalons, des responsabilités, des dépendances et des risques. | [Planification de la livraison](evals/innovation-workflows/README.fr.md#3-planifier-la-livraison) |
+| Carrière | [`job-application`](skills/job-application/SKILL.md) | Analyser une offre et adapter une candidature à partir d’expériences vérifiables. | [Adaptation d’une candidature](evals/career-workflows/README.fr.md#1-adapter-une-candidature) |
+| Carrière | [`technical-interview`](skills/technical-interview/SKILL.md) | S’entraîner aux questions techniques, en accompagnement ou en simulation. | [Entretien simulé](evals/career-workflows/README.fr.md#2-amorcer-un-entretien-simulé) |
+| Carrière | [`career-planning`](skills/career-planning/SKILL.md) | Prioriser les compétences à acquérir et planifier des jalons qui démontrent la progression. | [Progression professionnelle](evals/career-workflows/README.fr.md#3-planifier-sa-progression-professionnelle) |
 
 Chaque guide d’évaluation propose des scénarios en français et en anglais
 qu’on peut rejouer dans Codex CLI.
