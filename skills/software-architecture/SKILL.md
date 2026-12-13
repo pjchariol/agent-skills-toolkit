@@ -22,6 +22,10 @@ and operating conditions.
   simplest option that meets the known needs and name any condition that
   would change the recommendation.
 
+Read [decisions and validation](references/decisions-and-validation.md) for
+choices spanning several boundaries, hard-to-reverse decisions, or designs
+that depend on an unverified assumption.
+
 ## Validate the design
 
 1. Trace a representative successful flow from its trigger to its outcome.

@@ -19,6 +19,10 @@ metric, workload, target, and constraints such as memory or correctness.
 - Profile or instrument the relevant path to identify where the cost occurs.
   Treat suspected bottlenecks as hypotheses until evidence supports them.
 
+Read [benchmark design](references/benchmark-design.md) when planning
+comparative measurements, interpreting noisy results, or checking
+load-dependent tradeoffs.
+
 ## Compare changes
 
 1. Select one change that addresses the observed cost. State the expected

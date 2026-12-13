@@ -15,10 +15,15 @@ inputs. Record important assumptions when requirements are unclear.
   components. Focus the deepest checks on consequential or likely failures.
 - For each priority risk, state the behavior to exercise, its inputs or
   setup, and the observable result that distinguishes success from failure.
-  Cover boundaries, retries, and error paths where they change the outcome.
+  Tie that result to a contract, requirement, or independent check. Cover
+  boundaries, retries, and error paths where they change the outcome.
 - Prefer the smallest test boundary that exercises the risk. Use isolated
   tests for deterministic rules, integration tests for interactions and
   persistence, and a few system tests for essential cross-component journeys.
+
+Read [reliable test design](references/test-evidence-and-repeatability.md)
+when expected results are difficult to establish, tests are unstable, or the
+suite needs to be split across CI stages.
 
 ## Make the plan executable
 

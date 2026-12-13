@@ -28,9 +28,13 @@ findings. Default to reviewing and reporting. Apply changes only when authorized
 2. Attribute the issue to the change when the evidence shows it was introduced
    or made worse. For a diff review, mention relevant pre-existing issues
    separately and explain whether they affect the change being reviewed.
-3. Distinguish impact from confidence. Explain the condition under which a
-   defect matters and cite the evidence. When a claim needs more verification,
-   state what is missing. Report test results only for checks actually run.
+3. Distinguish impact, confidence, and repair priority. Explain the condition
+   under which a defect matters and cite the evidence. When a claim needs
+   more verification, state what is missing. Report test results only for
+   checks actually run.
+
+Read [audit scope and follow-up](references/audit-scope-and-follow-up.md)
+for broad reviews of existing code or reviews after corrections.
 
 ## Deliver the review
 

@@ -34,6 +34,9 @@ correction works. Match the investigation to the impact and the evidence at hand
    establishes, which hypotheses it rules out, and what is still uncertain.
    Confirm a cause only when the evidence connects it to the original symptom.
 
+Read [investigation and recovery](references/investigation-and-recovery.md)
+for intermittent failures, interacting faults, or unsuccessful changes.
+
 ## Propose and verify a correction
 
 - Recommend a targeted correction that addresses the identified mechanism.
@@ -44,7 +47,7 @@ correction works. Match the investigation to the impact and the evidence at hand
   change one logical cause at a time and preserve unrelated work. Before a
   risky or hard-to-reverse change, explain its effects and rollback options and
   get approval. When a change fails, inspect the new evidence before trying
-  another fix.
+  another fix and account for temporary changes before reusing the baseline.
 - Rerun the original failing case and check the expected functional result. Use
   or propose a focused regression test that fails on the original behavior and
   passes with the correction. Run relevant neighboring tests when authorized.

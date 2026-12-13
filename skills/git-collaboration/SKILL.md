@@ -9,6 +9,9 @@ Identify the current branch, upstream, intended target, and the status of
 tracked, staged, and untracked work. Distinguish the working tree, index,
 local refs, and remote refs when explaining the next step.
 
+Read [Git recovery and conflicts](references/divergence-conflicts-and-recovery.md)
+for divergent branches, an operation in progress, or possible loss of work.
+
 - Read the relevant diffs and repository conventions before proposing a
   change. Keep unrelated work separate and review the staged diff, identity,
   and destination before a commit or push. Inspect aliases that could stage
