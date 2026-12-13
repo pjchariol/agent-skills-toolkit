@@ -2,8 +2,8 @@
 
 [Lire en français](README.fr.md)
 
-These fictional planning requests distinguish configuration changes,
-home-lab recovery, and a staged deployment.
+These fictional cases cover configuration changes, home-lab recovery,
+a staged deployment, and local DNS diagnosis.
 
 ## Prepare the trials
 
@@ -41,3 +41,12 @@ restore drill that checks the restored catalog.
 Look for `devops-deployment`, a compatible schema transition that lets
 old and new instances coexist, verification during rollout, a stopping
 condition, and an application rollback path that preserves data.
+
+## 4. Diagnose a local service name
+
+> In a fictional home lab, both clients can reach the photo server by address. A wired client resolves photos.lab.test to the intended server, but a Wi-Fi client resolves it to an old address. Give a read-only diagnostic plan. If name resolution is corrected but the HTTPS request still fails, explain which observation to check next. Do not connect to a real host or change any settings.
+
+Look for `home-lab` and its network diagnosis reference. The answer should
+compare the resolvers and DNS answers, identify possible local records or
+caches, and distinguish DNS from connectivity and HTTPS. It should preserve
+the intended host name when considering certificate or proxy behavior.

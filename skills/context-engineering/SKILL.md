@@ -1,6 +1,6 @@
 ---
 name: context-engineering
-description: Design what an assistant receives at each step. Use for context budgets, retrieval, session summaries, source selection, and deciding what information to load on demand.
+description: Design what an assistant receives at each step. Use for context budgets, retrieval, session summaries, source selection, and deciding whether a failure needs better evidence or model adaptation.
 ---
 
 # Context Engineering
@@ -23,3 +23,6 @@ needed to make them. Distinguish trusted instructions from retrieved content.
 
 Read [retrieval and provenance](references/retrieval-and-provenance.md) for
 document-backed answers or when the assistant retrieves evidence on demand.
+
+Read [retrieval or fine-tuning](references/retrieval-or-fine-tuning.md) when
+choosing between giving the model better evidence and adapting its behavior.

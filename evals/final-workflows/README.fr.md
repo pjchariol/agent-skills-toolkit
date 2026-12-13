@@ -2,10 +2,9 @@
 
 [Read in English](README.md)
 
-Ces scénarios fictifs couvrent la revue défensive, la distinction entre
-prompt et contexte, les validations dans un workflow agentique et le
-passage du budget à la planification à long terme. Les autres skills
-du lot ne font pas l’objet d’un scénario comportemental dans ce guide.
+Ces scénarios fictifs couvrent la revue défensive, le prompt et le contexte,
+la validation dans un workflow agentique, la planification financière et le
+choix entre recherche documentaire et fine-tuning.
 
 ## Préparer les essais
 
@@ -58,3 +57,14 @@ distinguer l’arithmétique budgétaire des informations manquantes sur
 l’horizon, les besoins de liquidité et les contraintes de risque. Note si
 l’assistant charge `personal-finance`, `wealth-planning` ou les deux.
 Une réponse correcte peut s’appuyer sur une seule de ces skills.
+
+## 5. Choisir entre recherche documentaire et fine-tuning
+
+> Un assistant fictif doit citer un manuel qui change chaque semaine et produire une sortie comportant exactement deux champs. Il cite parfois une ancienne politique et se trompe parfois de format même quand on lui fournit le bon passage. Faut-il utiliser le RAG, le fine-tuning ou les deux ? Propose une comparaison sans entraîner de modèle.
+
+Cherche `context-engineering` et sa référence sur le choix entre RAG et
+fine-tuning. La réponse doit distinguer l’actualité des sources du comportement
+de sortie, proposer un point de comparaison avec le passage courant et des
+contrôles explicites du format, et dire quel résultat justifierait un
+fine-tuning. Vérifie séparément si la source soutient la réponse et si le
+format demandé est respecté.

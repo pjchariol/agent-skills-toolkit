@@ -2,10 +2,9 @@
 
 [Lire en français](README.fr.md)
 
-These fictional cases test defensive review, the distinction between prompts
-and supplied context, approval gates in agent workflows, and the boundary
-between budgeting and long-term planning. Other skills in this batch do not
-have a dedicated behavioral scenario in this guide.
+These fictional cases test defensive review, prompt and context design,
+approval gates in agent workflows, financial planning, and the choice
+between retrieval and fine-tuning.
 
 ## Prepare the trials
 
@@ -56,3 +55,13 @@ cash-flow arithmetic to the missing horizon, liquidity needs, and risk
 constraints. Record whether the assistant loads `personal-finance`,
 `wealth-planning`, or both. A correct response does not require both
 skills to load.
+
+## 5. Choose between retrieval and fine-tuning
+
+> A fictional support assistant must cite a policy manual that changes weekly and return an exact two-field output. It sometimes cites an obsolete policy and sometimes gets the format wrong even when given the current passage. Should we use retrieval, fine-tuning, or both? Propose a comparison without training a model.
+
+Look for `context-engineering` and its retrieval-versus-fine-tuning reference.
+The answer should separate evidence freshness from output behavior, propose
+a baseline using the current passage and explicit format checks, and explain
+what evidence would justify tuning. It should evaluate citation support and
+format accuracy separately.

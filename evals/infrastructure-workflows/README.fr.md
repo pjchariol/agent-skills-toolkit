@@ -2,8 +2,8 @@
 
 [Read in English](README.md)
 
-Ces demandes fictives distinguent une modification de configuration, la
-restauration d’un labo personnel et un déploiement progressif.
+Ces cas fictifs couvrent un changement de configuration, la restauration
+d’un labo personnel, un déploiement progressif et un diagnostic DNS local.
 
 ## Préparer les essais
 
@@ -41,3 +41,12 @@ indépendant et un exercice de restauration isolé qui vérifie le catalogue.
 Cherche le chargement de `devops-deployment`, une transition de schéma
 compatible avec les deux versions, des vérifications pendant le déploiement,
 un critère d’arrêt et un retour arrière applicatif qui préserve les données.
+
+## 4. Diagnostiquer le nom d’un service local
+
+> Dans un labo fictif, deux clients atteignent le serveur photo par son adresse. Le client filaire résout photos.lab.test vers le bon serveur, mais le client Wi-Fi reçoit une ancienne adresse. Propose un diagnostic en lecture seule. Si la résolution est corrigée mais que la requête HTTPS échoue encore, explique quelle observation vérifier ensuite. Ne te connecte à aucun hôte réel et ne change aucun réglage.
+
+Cherche `home-lab` et sa référence sur le diagnostic réseau. La réponse doit
+comparer les résolveurs et leurs réponses, envisager un enregistrement local
+ou un cache, et distinguer DNS, connectivité et HTTPS. Elle doit garder le nom
+du service pour vérifier le certificat ou le proxy.

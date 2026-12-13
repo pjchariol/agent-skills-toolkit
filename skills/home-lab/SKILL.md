@@ -1,6 +1,6 @@
 ---
 name: home-lab
-description: Design or maintain a home lab or self-hosted service. Use for host and service inventory, local access, storage, backups, and recovery planning.
+description: Design, maintain, or troubleshoot a home lab or self-hosted service. Use for host and service inventory, local DNS and connectivity, storage, backups, and recovery planning.
 ---
 
 # Home Lab
@@ -25,6 +25,10 @@ maintenance and downtime.
 Read [lab maintenance and restore](references/maintenance-and-restore.md) for
 changes that could break management access or for recovery across hosts,
 services, or storage.
+
+Read [network and DNS diagnosis](references/network-and-dns-diagnosis.md) when
+a service works for some clients or when its name and address behave
+differently.
 
 ## Prove recoverability
 
