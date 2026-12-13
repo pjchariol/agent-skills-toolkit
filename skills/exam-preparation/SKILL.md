@@ -18,6 +18,10 @@ exam. Use the instructions they provide to determine which aids are allowed.
 - Separate review, retrieval practice, and feedback. Use practice questions
   to uncover gaps, then correct one set before starting the next.
 
+Read [coverage and practice](references/coverage-and-practice.md) when
+combining course materials, allocating space on an allowed sheet, or tracking
+readiness over several practice sets.
+
 ## Match the exam conditions
 
 - **Allowed reference sheet.** Apply the confirmed format, page count,

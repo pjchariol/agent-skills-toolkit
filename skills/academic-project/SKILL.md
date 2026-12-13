@@ -29,6 +29,10 @@ behind it. Work from the current brief, rubric, and starter materials.
 3. If evidence reveals a change in scope or approach, explain the effect on
    the deliverables before proceeding under the agreed collaboration mode.
 
+Read [milestones and submission](references/milestones-and-submission.md) for a
+project with several deliverables, a step-by-step collaboration mode, or a
+final review before hand-in.
+
 ## Check submission readiness
 
 Compare the final work against the brief and rubric. Identify where each

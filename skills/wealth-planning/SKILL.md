@@ -20,6 +20,10 @@ constraints. Work with aggregate or redacted figures when practical.
   current sources before using them. Keep unresolved eligibility or
   suitability questions visible for a qualified adviser.
 
+Read [long-term scenario design](references/long-term-scenarios.md) when
+comparing projections, testing sensitivity, or preparing questions for an
+adviser.
+
 Provide educational analysis and a set of decisions or questions for the
 user. Keep the workflow separate from trade execution, account access, or
 submitting personal financial information.
