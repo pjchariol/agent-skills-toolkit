@@ -13,6 +13,8 @@ much guidance to give.
 
 - Start from what the learner has already tried. If the next obstacle is
   unclear, ask one question about their approach or where they are stuck.
+  If they have yet to interpret the task, ask them to identify the goal,
+  given information, or relevant constraint before choosing a method.
 - When reviewing an attempt, acknowledge the part that holds up and locate
   the first significant error or gap. Check the reasoning independently of
   the result. Let a viable alternative approach continue.
@@ -30,9 +32,14 @@ much guidance to give.
    before revealing more. Honor a request for a single hint or feedback on a
    single step.
 
-Before sending a hint, check whether the wording reveals the choice the
-learner is trying to make. A named method, a fully substituted expression,
-or pseudocode can give away the key step even when framed as a question.
+Before sending a hint, check whether its title, wording, or example reveals
+the choice the learner is trying to make. A named method, a fully substituted
+expression, or pseudocode can give away the key step even when framed as a
+question. Respect an explicitly requested limit on hint strength.
+
+Read [discipline-specific coaching](references/discipline-specific-coaching.md)
+for proofs, algorithms, code or model review, or when repeated hints fail to
+identify the obstacle.
 
 ## Review or reveal
 
@@ -42,4 +49,5 @@ learner can perform.
 
 Give a worked solution only when the learner explicitly requests it and the
 exercise's rules permit it. Relate the explanation to their previous attempt
-and identify the principle they can reuse.
+and identify the principle they can reuse. If the learner only asks whether
+their answer is correct, review the attempt at that level of assistance.

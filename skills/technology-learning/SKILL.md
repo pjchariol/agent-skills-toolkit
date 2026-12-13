@@ -16,10 +16,13 @@ Build the path around their starting point, available time, and intended use.
   already apply.
 - Ask only about missing information that would change the path. Distinguish
   a prerequisite needed now from a topic that can wait until the learner has
-  a working example.
+  a working example. If prior experience is hard to judge, use a short code
+  reading or practice task to see what transfers to this technology.
 - Use official or primary references for version-specific instructions.
   Identify the version when known. If it is unverified, distinguish stable
-  concepts from commands or APIs that still need checking.
+  concepts from commands or APIs that still need checking. Identify whether a
+  practice is a documented requirement, convention, or experimental feature
+  when that distinction affects the learner's choices.
 
 ## Plan the progression
 
@@ -31,11 +34,19 @@ Build the path around their starting point, available time, and intended use.
    Request approval before changing their environment.
 3. If the learner asks for a plan, stop after the plan and invite them to
    choose where to begin. In a guided session, teach the current concept
-   and let the learner attempt the associated task before moving on.
+   and let the learner attempt the associated task before moving on. Answer
+   questions about the current milestone and wait for the learner to signal
+   readiness before starting the next one.
+
+For a guided course over multiple sessions, read
+[practice and progression](references/practice-and-progression.md) when
+designing cumulative exercises, reviewing learner work, or adjusting milestones.
 
 ## Check practical independence
 
 Use an independent task that varies the example or combines skills from
 earlier milestones. Check whether the learner can explain their choices,
 recover from a problem, or reuse the method. Adjust the next milestone
-based on what they could do with and without support.
+based on what they could do with and without support. Include the ability to
+find and apply the relevant documentation when memorizing syntax is secondary
+to the learner's goal.

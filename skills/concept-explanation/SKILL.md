@@ -18,6 +18,9 @@ Use what they already know and the specific distinction they are trying to make.
 - For requests limited to hints or feedback on an unfinished exercise, honor
   the requested level of help. A concept explanation can use a separate
   example while preserving the learner's own next step.
+- Use the terminology and conventions relevant to the learner's material.
+  When a definition varies by source or field, state which convention the
+  explanation uses and where it would change the result.
 
 ## Connect intuition to mechanism
 
@@ -32,9 +35,16 @@ Use what they already know and the specific distinction they are trying to make.
    counterexample or contrasting case if it would show why that condition
    matters.
 
+Read [repair and formal reasoning](references/repair-and-formal-reasoning.md)
+when the learner rejects or cannot follow an explanation, or asks to understand
+a formal derivation in detail.
+
 ## Check transfer
 
 When the learner wants to apply the idea or check their understanding, offer
 one new situation that requires using the same principle under a different
-condition. Ask them to predict or justify the outcome and give them time to
-answer. Use their reasoning to identify what still needs explaining.
+condition. Change what they need to reason about, such as an assumption or the
+available evidence. Ask them to predict or justify the outcome and wait for
+their answer. Explain what holds in their reasoning and distinguish a
+conceptual gap from a calculation, notation, or vocabulary error. In a paced
+session, let the learner respond to the feedback before starting a new part.

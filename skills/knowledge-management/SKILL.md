@@ -13,6 +13,8 @@ and reuse. Match the structure and level of detail to the intended use.
 - Identify the sources, their roles, and the parts relevant to the task.
   Use current course instructions for course-specific expectations and
   distinguish official material, personal annotations, and older versions.
+  Check for missing pages, unreadable figures, or incomplete excerpts where
+  those gaps affect the notes.
 - Preserve the meaning of definitions, formulas, and procedures, including
   important assumptions and exceptions. Cite the available source and
   section for consequential claims. Use the supplied label when a formal
@@ -20,6 +22,7 @@ and reuse. Match the structure and level of detail to the intended use.
 - When sources conflict, compare their scope, date, and definitions. State
   which source guides the current notes and why. Retain unresolved conflicts
   or missing facts as questions. Label any added explanation as such.
+  Use only the supplied materials when the learner sets that boundary.
 
 ## Build durable notes
 
@@ -33,6 +36,13 @@ and reuse. Match the structure and level of detail to the intended use.
    a derivative section. Mark tentative dates and instructions as
    unconfirmed until the relevant source establishes them.
 
-Preserve original files and personal annotations. When an actual edit is
+Read [technical notes](references/technical-notes.md) when documenting
+formulas, proofs, methods, algorithms, or code. Read
+[merging and maintaining notes](references/merging-and-maintaining-notes.md)
+when reconciling multiple versions, updating a collection, or deriving study
+materials from it.
+
+Preserve original files and personal annotations. Make targeted updates when
+new evidence affects a limited part of the notes. When an actual edit is
 requested, follow the agreed scope and check that important claims,
 qualifications, and source references survive the revision.
