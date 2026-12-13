@@ -20,3 +20,7 @@ latency goal, and what data must remain local.
 - Check where inputs, outputs, telemetry, and caches go. If access is
   intended to remain local, verify the listening scope before connecting
   other clients. Install software or change settings within the approved scope.
+
+Read [memory and workload fit](references/memory-and-workload.md) when
+estimating capacity, diagnosing an unexpected memory limit, or comparing local
+configurations.

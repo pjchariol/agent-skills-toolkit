@@ -22,5 +22,9 @@ are known. Use model-driven decisions only where the work genuinely varies.
    synthetic data. Verify the resulting state rather than trusting the
    assistant's report alone.
 
+Read [tool contracts and recovery](references/tool-contracts-and-recovery.md)
+for MCP or other integrations with side effects, external approval, or resumable
+execution.
+
 Keep designs focused on authorized, benign operations. Validate access
 boundaries without building or automating offensive workflows.

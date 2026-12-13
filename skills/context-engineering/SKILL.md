@@ -20,3 +20,6 @@ needed to make them. Distinguish trusted instructions from retrieved content.
 - Evaluate whether context selection improves grounding or reduces usage
   on the same task. Measure retrieved volume and check whether important
   evidence was skipped, buried, or replaced by stale context.
+
+Read [retrieval and provenance](references/retrieval-and-provenance.md) for
+document-backed answers or when the assistant retrieves evidence on demand.

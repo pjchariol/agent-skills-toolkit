@@ -33,3 +33,9 @@ lost. Define the expected decision or result before running the trial. For
 conditional resources, check whether the agent can find the right file for
 that case and handle a simple request without opening unrelated files.
 Record whether the rule was checked by inspection or observed in a session.
+
+When neighboring skills overlap, use a shared scenario and identify which
+skill should own the outcome. Keep a project-specific preference in the
+appropriate local guidance when it does not belong in the shared method.
+For a private source, keep a local note of where significant requirements
+were preserved when that traceability is needed.

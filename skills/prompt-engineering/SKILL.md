@@ -18,3 +18,7 @@ have, and the expected output. Identify the failure the revision should fix.
   with the previous prompt on a typical case and a case that probes the
   boundary. Hold the model, inputs, and surrounding context fixed where
   practical. Record what was checked and what remains untested.
+
+Read [output contracts](references/output-contracts.md) when downstream software
+consumes the response or when the same prompt must handle several input
+variants.

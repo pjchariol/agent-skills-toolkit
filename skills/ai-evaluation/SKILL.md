@@ -22,3 +22,7 @@ will inform. Define observable criteria before seeing the outputs.
 - Report sample sizes, observed variation, and any cost or latency actually
   measured. Separate deterministic checks from model behavior and qualify
   conclusions based on a small sample.
+
+Read [comparisons and scoring](references/comparisons-and-scoring.md) when
+attributing a change to one component, designing a rubric, or using a model to
+score qualitative outputs.
