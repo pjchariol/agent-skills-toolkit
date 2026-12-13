@@ -76,13 +76,21 @@ into demonstrable milestones. The
 [shared evaluation](../../evals/career-workflows/README.md) covers the three
 workflows with fictional profiles.
 
+## Research and decision pilots
+
+[`research-verification`](../../skills/research-verification/SKILL.md) traces
+claims to evidence and examines disagreements.
+[`decision-support`](../../skills/decision-support/SKILL.md) compares choices
+and identifies when the recommendation would change. Their
+[shared evaluation](../../evals/research-and-decisions/README.md) tests the
+two workflows with fictional cases.
+
 ## Other candidates
 
 | Category | Examples under consideration |
 | --- | --- |
 | Software engineering | Git collaboration |
 | Systems and infrastructure | System configuration, home labs, and deployment |
-| Research and decision-making | Source verification and structured comparisons |
 | Artificial intelligence | Prompt design, agent engineering, and AI evaluation |
 | Finance | Personal budgeting and understanding investment concepts |
 | Personal organization | Planning and reviewing a personal workload |

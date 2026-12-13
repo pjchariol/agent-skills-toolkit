@@ -79,13 +79,21 @@ compétences à acquérir en jalons démontrables.
 L’[évaluation commune](../../evals/career-workflows/README.fr.md) utilise des
 profils fictifs pour couvrir les trois méthodes.
 
+## Pilotes de recherche et de prise de décision
+
+[`research-verification`](../../skills/research-verification/SKILL.md)
+remonte aux preuves et examine les désaccords.
+[`decision-support`](../../skills/decision-support/SKILL.md) compare les
+options et précise le seuil de basculement d’une recommandation.
+Leur [évaluation commune](../../evals/research-and-decisions/README.fr.md)
+met les deux méthodes à l’épreuve sur des scénarios fictifs.
+
 ## Autres pistes
 
 | Catégorie | Exemples à l’étude |
 | --- | --- |
 | Génie logiciel | Collaboration avec Git |
 | Systèmes et infrastructures | Configuration de systèmes, labos personnels et déploiement |
-| Recherche et prise de décision | Vérification des sources et comparaison structurée |
 | Intelligence artificielle | Conception de prompts, ingénierie des agents et évaluation de l’IA |
 | Finance | Budget personnel et compréhension des notions d’investissement |
 | Organisation personnelle | Planification et suivi de la charge de travail personnelle |

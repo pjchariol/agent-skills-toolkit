@@ -38,6 +38,8 @@ steps and compatibility status.
 | Career | [`job-application`](skills/job-application/SKILL.md) | Analyze a posting and tailor application materials from verified experience. | [Tailor a candidacy](evals/career-workflows/README.md#1-tailor-a-candidacy) |
 | Career | [`technical-interview`](skills/technical-interview/SKILL.md) | Practise technical questions and get feedback in coaching or simulation. | [Start a mock interview](evals/career-workflows/README.md#2-start-a-mock-interview) |
 | Career | [`career-planning`](skills/career-planning/SKILL.md) | Prioritize skill gaps and plan milestones that demonstrate progress. | [Plan career development](evals/career-workflows/README.md#3-plan-career-development) |
+| Research and decision-making | [`research-verification`](skills/research-verification/SKILL.md) | Verify claims and compare conflicting evidence. | [Verify a claim](evals/research-and-decisions/README.md#1-verify-a-claim-with-conflicting-sources) |
+| Research and decision-making | [`decision-support`](skills/decision-support/SKILL.md) | Compare options and show when a recommendation would change. | [Compare workflows](evals/research-and-decisions/README.md#2-compare-two-delivery-plans) |
 
 Each evaluation guide includes cases in French and English that can be
 replayed in Codex CLI.

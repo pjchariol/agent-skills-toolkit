@@ -38,6 +38,8 @@ Le [guide d’installation](docs/installation/README.fr.md) présente la marche
 | Carrière | [`job-application`](skills/job-application/SKILL.md) | Analyser une offre et adapter une candidature à partir d’expériences vérifiables. | [Adaptation d’une candidature](evals/career-workflows/README.fr.md#1-adapter-une-candidature) |
 | Carrière | [`technical-interview`](skills/technical-interview/SKILL.md) | S’entraîner aux questions techniques, en accompagnement ou en simulation. | [Entretien simulé](evals/career-workflows/README.fr.md#2-amorcer-un-entretien-simulé) |
 | Carrière | [`career-planning`](skills/career-planning/SKILL.md) | Prioriser les compétences à acquérir et planifier des jalons qui démontrent la progression. | [Progression professionnelle](evals/career-workflows/README.fr.md#3-planifier-sa-progression-professionnelle) |
+| Recherche et prise de décision | [`research-verification`](skills/research-verification/SKILL.md) | Vérifier des affirmations et comparer des preuves divergentes. | [Vérification d’une affirmation](evals/research-and-decisions/README.fr.md#1-vérifier-une-affirmation-avec-des-sources-divergentes) |
+| Recherche et prise de décision | [`decision-support`](skills/decision-support/SKILL.md) | Comparer les options et préciser quand la recommandation change. | [Comparaison de méthodes](evals/research-and-decisions/README.fr.md#2-comparer-deux-méthodes-de-compilation) |
 
 Chaque guide d’évaluation propose des scénarios en français et en anglais
 qu’on peut rejouer dans Codex CLI.
