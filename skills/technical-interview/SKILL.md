@@ -19,6 +19,10 @@ learner wants to practise and how feedback should be delivered.
   examples needed to understand the task. Keep solution strategies,
   hidden cases, and rubric details for the debrief unless requested.
 
+Read [practice and debrief](references/practice-and-debrief.md) for a mock
+interview, a practice plan across several sessions, or feedback on a design
+exercise.
+
 ## Conduct and debrief
 
 Respond to the candidate's clarifying questions and present follow-ups based
@@ -28,5 +32,5 @@ During a simulation, intervene only as allowed by the agreed format.
 
 In feedback, cite one concrete strength and one priority improvement.
 Distinguish technical mistakes from communication issues, and demonstrated
-skills from skills not yet evaluated. Propose one focused practice task and
-avoid predicting a hiring decision.
+skills from skills not yet evaluated. Identify which steps required prompting.
+Propose one focused practice task and avoid predicting a hiring decision.

@@ -20,6 +20,11 @@ comparison.
   weights when their meaning is clear and the user supplies or accepts them.
   Avoid scores that imply precision the evidence cannot support.
 
+Read [sensitivity and
+reversibility](references/sensitivity-and-reversibility.md) when uncertain
+costs or priorities could change the choice, or when the decision can be
+delayed or staged.
+
 ## Make the recommendation conditional
 
 Name the option that best meets the stated priorities, the main tradeoff, and

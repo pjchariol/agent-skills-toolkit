@@ -20,6 +20,10 @@ experience.
 - Assess whether a gap needs clarification, preparation, or honest wording
   in the application. Avoid declaring a requirement flexible without evidence.
 
+Read [role fit and CV evidence](references/role-fit-and-cv-evidence.md) when
+the posting has several requirements, the applicant is changing fields, or the
+CV needs substantial tailoring.
+
 ## Draft from evidence
 
 Select a few examples that match the role and describe the applicant's

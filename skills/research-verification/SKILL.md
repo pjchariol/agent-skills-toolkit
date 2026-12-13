@@ -13,6 +13,7 @@ relevant scope, date, population, or version before comparing sources.
 - Prefer direct evidence such as original reports, data, specifications,
   or experiments. Use summaries to locate the original when possible.
   Assess whether the source's method and context support the specific claim.
+  Treat reports based on the same underlying evidence as dependent sources.
 - Trace consequential claims to the source and passage actually examined.
   Distinguish observations from inferences. If a source is inaccessible,
   state the limitation and qualify conclusions that depend on that source.
@@ -20,6 +21,11 @@ relevant scope, date, population, or version before comparing sources.
   methods, and conditions before combining results. Look for credible
   evidence that would change the conclusion. Keep unresolved disagreements
   visible.
+
+Read [source independence and quantitative
+claims](references/sources-and-quantitative-claims.md) when several sources may
+reuse the same evidence, a claim depends on numbers, or the conclusion implies
+causation.
 
 ## State what follows
 

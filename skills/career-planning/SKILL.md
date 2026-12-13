@@ -21,6 +21,11 @@ evidence as the starting point.
 - Prefer a short list of priorities and reuse existing projects when they
   can provide stronger evidence than starting another one.
 
+Read [skill gaps and portfolio
+evidence](references/skill-gaps-and-portfolio.md) when several career paths
+remain plausible, the roadmap needs demonstrable outcomes, or existing projects
+could provide evidence.
+
 ## Build the roadmap
 
 Allocate the available time to concrete milestones. Give each one a
