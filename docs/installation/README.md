@@ -2,9 +2,17 @@
 
 [Lire en français](README.fr.md)
 
-Choose a skill in [`skills/`](../../skills/). Each current skill is
-self-contained in its own `SKILL.md`. Use the instructions for your assistant
-and test with the [fictional evaluation projects](../../evals/).
+Clone the public Toolkit, then choose a skill in [`skills/`](../../skills/).
+
+```sh
+git clone https://github.com/pjchariol/agent-skills-toolkit.git
+cd agent-skills-toolkit
+```
+
+Keep the entire skill folder together. It contains `SKILL.md` and may
+include references or other resources used during a task. Follow the
+instructions for your assistant and try the
+[fictional evaluation projects](../../evals/).
 Include the [MIT License](../../LICENSE) when redistributing a skill.
 
 ## Codex CLI
@@ -36,9 +44,9 @@ folder. Run the following commands from the Toolkit root.
 ```sh
 skill_name=codebase-orientation
 skill_export="$(mktemp -d)"
-mkdir -p "$skill_export/$skill_name"
-cp "skills/$skill_name/SKILL.md" LICENSE "$skill_export/$skill_name/"
-(cd "$skill_export" && zip "$skill_name.zip" "$skill_name/SKILL.md" "$skill_name/LICENSE")
+cp -R "skills/$skill_name" "$skill_export/"
+cp LICENSE "$skill_export/$skill_name/"
+(cd "$skill_export" && zip -r "$skill_name.zip" "$skill_name")
 printf '%s\n' "$skill_export/$skill_name.zip"
 ```
 

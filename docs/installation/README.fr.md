@@ -2,9 +2,16 @@
 
 [Read in English](README.md)
 
-Choisis une skill dans [`skills/`](../../skills/). Les skills actuelles sont
-autonomes dans leur propre fichier `SKILL.md`. Suis les instructions pour ton
-assistant et fais un essai avec les [projets fictifs](../../evals/).
+Clone le Toolkit public, puis choisis une skill dans [`skills/`](../../skills/).
+
+```sh
+git clone https://github.com/pjchariol/agent-skills-toolkit.git
+cd agent-skills-toolkit
+```
+
+Garde le dossier complet. Il contient `SKILL.md` et peut inclure des références
+ou d’autres ressources utilisées pendant une tâche. Suis les instructions
+pour ton assistant et fais un essai avec les [projets fictifs](../../evals/).
 Inclus la [licence MIT](../../LICENSE) lorsque tu redistribues une skill.
 
 ## Codex CLI
@@ -38,9 +45,9 @@ du Toolkit.
 ```sh
 skill_name=codebase-orientation
 skill_export="$(mktemp -d)"
-mkdir -p "$skill_export/$skill_name"
-cp "skills/$skill_name/SKILL.md" LICENSE "$skill_export/$skill_name/"
-(cd "$skill_export" && zip "$skill_name.zip" "$skill_name/SKILL.md" "$skill_name/LICENSE")
+cp -R "skills/$skill_name" "$skill_export/"
+cp LICENSE "$skill_export/$skill_name/"
+(cd "$skill_export" && zip -r "$skill_name.zip" "$skill_name")
 printf '%s\n' "$skill_export/$skill_name.zip"
 ```
 
