@@ -95,6 +95,14 @@ plans compatible application rollouts. Their
 [shared evaluation](../../evals/infrastructure-workflows/README.md)
 uses fictional environments to check each workflow.
 
+## Data pilots
+
+[`data-modeling`](../../skills/data-modeling/SKILL.md) represents domain
+rules and historical relationships.
+[`database-engineering`](../../skills/database-engineering/SKILL.md) plans
+compatible changes to databases with existing data. Their
+[shared evaluation](../../evals/data-workflows/README.md) checks both workflows.
+
 ## Other candidates
 
 | Category | Examples under consideration |

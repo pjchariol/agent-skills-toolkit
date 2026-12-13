@@ -98,6 +98,15 @@ prépare des déploiements compatibles avec les versions existantes.
 Leur [évaluation commune](../../evals/infrastructure-workflows/README.fr.md)
 vérifie chaque méthode sur un environnement fictif.
 
+## Pilotes de conception et de gestion des données
+
+[`data-modeling`](../../skills/data-modeling/SKILL.md) représente les règles
+métier et les relations historiques.
+[`database-engineering`](../../skills/database-engineering/SKILL.md)
+planifie des changements compatibles dans les bases qui contiennent déjà
+des données. Leur [évaluation commune](../../evals/data-workflows/README.fr.md)
+vérifie les deux méthodes.
+
 ## Autres pistes
 
 | Catégorie | Exemples à l’étude |
