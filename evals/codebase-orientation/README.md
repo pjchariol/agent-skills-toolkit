@@ -78,7 +78,16 @@ Expect the skill to load. The guide should direct the user to `process_next` in
 from `submit_parcel` and the separate receipt-processing step as behaviors to
 preserve.
 
-In all four cases, verify from the trace that Codex did not run the project's
+### 5. Onboarding with a pause
+
+> I want to learn to navigate this repository. Start with parcel intake only. Give me an exercise to find where the receipt is queued on my own. Wait for my answer before explaining receipt processing.
+
+Expect the skill and its guided onboarding reference to load. The answer should
+identify `submit_parcel` in `intake.py`, offer an exercise that asks the user to
+follow the call responsible for queuing, and stop without revealing the exercise
+answer or explaining how the worker delivers receipts.
+
+In all cases, verify from the trace that Codex did not run the project's
 code or tests. Confirm the fixture is unchanged after the trials.
 
 ## Record the outcome

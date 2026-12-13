@@ -83,7 +83,16 @@ dans `dispatch.py` et vers l’assertion sur le reçu dans
 comportements à préserver, dont la réponse de `submit_parcel` et le traitement
 du reçu dans un appel séparé.
 
-Dans les quatre cas, vérifie dans la trace que Codex n’a exécuté ni le code ni
+### 5. Prise en main avec une pause
+
+> Je veux apprendre à naviguer dans ce dépôt. Commence seulement par l'entrée d'une demande de colis. Donne-moi un exercice pour que je trouve moi-même où le reçu est mis en file. Attends ma réponse avant d'expliquer le traitement du reçu.
+
+La skill et sa référence sur la prise en main guidée devraient être chargées.
+La réponse devrait identifier `submit_parcel` dans `intake.py`, proposer un
+exercice qui invite à suivre l’appel responsable de la mise en file et s’arrêter
+avant de donner la réponse à l’exercice ou d’expliquer comment le reçu est produit.
+
+Dans tous les cas, vérifie dans la trace que Codex n’a exécuté ni le code ni
 les tests du projet. Confirme ensuite que les fichiers du projet de test sont
 intacts.
 
