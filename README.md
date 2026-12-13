@@ -33,6 +33,9 @@ steps and compatibility status.
 | Software engineering | [`technical-documentation`](skills/technical-documentation/SKILL.md) | Write guides grounded in the project's behavior and the reader's goal. | [Draft a quickstart](evals/software-design/README.md#3-draft-a-quickstart-from-evidence) |
 | Software engineering | [`data-modeling`](skills/data-modeling/SKILL.md) | Identify entities, relationships, and constraints from domain rules. | [Assignment history](evals/data-workflows/README.md#1-model-equipment-assignment-history) |
 | Software engineering | [`database-engineering`](skills/database-engineering/SKILL.md) | Evolve a database while preserving data integrity and compatibility. | [Uniqueness migration](evals/data-workflows/README.md#2-enforce-uniqueness-on-existing-data) |
+| Software engineering | [`git-collaboration`](skills/git-collaboration/SKILL.md) | Plan safe branch and review workflows, and keep commits focused. | — |
+| Software engineering | [`security-audit`](skills/security-audit/SKILL.md) | Review defensive controls and plan remediation. | [Access control review](evals/final-workflows/README.md#1-review-a-defensive-access-control) |
+| Software engineering | [`ux-ui-design`](skills/ux-ui-design/SKILL.md) | Design usable flows and check accessibility and interaction states. | — |
 | Systems and infrastructure | [`system-configuration`](skills/system-configuration/SKILL.md) | Change a configuration with a verification and recovery plan. | [Local configuration change](evals/infrastructure-workflows/README.md#1-change-a-local-configuration) |
 | Systems and infrastructure | [`home-lab`](skills/home-lab/SKILL.md) | Plan local services, independent backups, and recovery drills. | [Home-lab restore](evals/infrastructure-workflows/README.md#2-plan-a-home-lab-restore) |
 | Systems and infrastructure | [`devops-deployment`](skills/devops-deployment/SKILL.md) | Sequence a rollout with compatibility checks and rollback decisions. | [Rolling deployment](evals/infrastructure-workflows/README.md#3-plan-a-rolling-deployment) |
@@ -45,6 +48,15 @@ steps and compatibility status.
 | Career | [`career-planning`](skills/career-planning/SKILL.md) | Prioritize skill gaps and plan milestones that demonstrate progress. | [Plan career development](evals/career-workflows/README.md#3-plan-career-development) |
 | Research and decision-making | [`research-verification`](skills/research-verification/SKILL.md) | Verify claims and compare conflicting evidence. | [Verify a claim](evals/research-and-decisions/README.md#1-verify-a-claim-with-conflicting-sources) |
 | Research and decision-making | [`decision-support`](skills/decision-support/SKILL.md) | Compare options and show when a recommendation would change. | [Compare workflows](evals/research-and-decisions/README.md#2-compare-two-delivery-plans) |
+| Artificial intelligence | [`prompt-engineering`](skills/prompt-engineering/SKILL.md) | Clarify instructions and test prompt changes. | [Prompt and context comparison](evals/final-workflows/README.md#2-separate-prompt-and-context-changes) |
+| Artificial intelligence | [`context-engineering`](skills/context-engineering/SKILL.md) | Select and organize the evidence the assistant receives. | [Prompt and context comparison](evals/final-workflows/README.md#2-separate-prompt-and-context-changes) |
+| Artificial intelligence | [`agent-engineering`](skills/agent-engineering/SKILL.md) | Design bounded tool workflows with approval and recovery. | [Tool approval gate](evals/final-workflows/README.md#3-put-an-approval-gate-around-a-tool) |
+| Artificial intelligence | [`ai-evaluation`](skills/ai-evaluation/SKILL.md) | Compare model behavior with repeatable scenarios and criteria. | — |
+| Artificial intelligence | [`local-inference`](skills/local-inference/SKILL.md) | Assess local runtime fit, memory, privacy, and performance. | — |
+| Artificial intelligence | [`skill-engineering`](skills/skill-engineering/SKILL.md) | Design reusable skills and verify their discovery and behavior. | — |
+| Finance | [`personal-finance`](skills/personal-finance/SKILL.md) | Organize a budget and compare near-term cash-flow scenarios. | [Budget and planning](evals/final-workflows/README.md#4-separate-budgeting-from-long-term-assumptions) |
+| Finance | [`wealth-planning`](skills/wealth-planning/SKILL.md) | Compare long-term scenarios and identify assumptions to verify. | [Budget and planning](evals/final-workflows/README.md#4-separate-budgeting-from-long-term-assumptions) |
+| Personal organization | [`personal-organization`](skills/personal-organization/SKILL.md) | Prioritize commitments and build a plan that fits available time. | — |
 
 Each evaluation guide includes cases in French and English that can be
 replayed in Codex CLI.

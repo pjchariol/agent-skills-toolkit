@@ -103,14 +103,21 @@ rules and historical relationships.
 compatible changes to databases with existing data. Their
 [shared evaluation](../../evals/data-workflows/README.md) checks both workflows.
 
-## Other candidates
+## Expanded catalog
 
-| Category | Examples under consideration |
-| --- | --- |
-| Software engineering | Git collaboration |
-| Artificial intelligence | Prompt design, agent engineering, and AI evaluation |
-| Finance | Personal budgeting and understanding investment concepts |
-| Personal organization | Planning and reviewing a personal workload |
+The catalog now includes Git collaboration, defensive security, interface
+design, AI workflows, financial planning, and personal organization. The
+[selected evaluation](../../evals/final-workflows/README.md) covers access
+controls, prompt and context boundaries, tool approvals, and budgeting.
+
+## Possible extensions
+
+Network engineering is currently part of the home lab scope. AI fundamentals
+can use concept explanation, while MCP integration and retrieval workflows
+draw on agent engineering, context engineering, and AI evaluation.
+Investment analysis is currently part of long-term financial scenarios.
+Consider dedicated skills for these areas when a distinct trigger and
+evaluation case justify them.
 
 Take a candidate forward when it has a distinct trigger, a useful outcome,
 and a representative example that can be evaluated with public or fictional

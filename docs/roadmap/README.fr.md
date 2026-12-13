@@ -107,14 +107,23 @@ planifie des changements compatibles dans les bases qui contiennent déjà
 des données. Leur [évaluation commune](../../evals/data-workflows/README.fr.md)
 vérifie les deux méthodes.
 
-## Autres pistes
+## Élargissement du catalogue
 
-| Catégorie | Exemples à l’étude |
-| --- | --- |
-| Génie logiciel | Collaboration avec Git |
-| Intelligence artificielle | Conception de prompts, ingénierie des agents et évaluation de l’IA |
-| Finance | Budget personnel et compréhension des notions d’investissement |
-| Organisation personnelle | Planification et suivi de la charge de travail personnelle |
+Le catalogue couvre maintenant la collaboration Git, la sécurité défensive,
+la conception d’interfaces, les workflows d’IA, la planification financière
+et l’organisation personnelle. L’[évaluation ciblée](../../evals/final-workflows/README.fr.md)
+porte sur les contrôles d’accès, le prompt et son contexte, les validations
+avant l’usage d’outils et le budget.
+
+## Extensions possibles
+
+Les besoins réseau font partie du périmètre des labos personnels. Les
+fondements de l’IA peuvent s’appuyer sur l’explication de concepts.
+Les intégrations MCP et les workflows de recherche documentaire s’appuient
+sur l’ingénierie des agents, du contexte et de l’évaluation.
+L’analyse d’investissements s’inscrit dans la planification à long terme.
+Ces sujets pourront devenir des skills distinctes lorsqu’un déclencheur et
+un scénario d’évaluation le justifieront.
 
 On pourra retenir une piste quand elle aura un déclencheur distinct, un
 résultat utile et un exemple représentatif évaluable avec des ressources
