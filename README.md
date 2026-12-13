@@ -90,3 +90,7 @@ Run the same checks as GitHub Actions before committing.
 The checks validate skill metadata, local Markdown link targets and bilingual
 README links, and run the fictional project's unit tests. Use the evaluation
 guide for Codex behavior trials.
+
+## License
+
+The Toolkit is available under the [MIT License](LICENSE).

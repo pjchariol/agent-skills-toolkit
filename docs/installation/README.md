@@ -5,6 +5,7 @@
 Choose a skill in [`skills/`](../../skills/). Each current skill is
 self-contained in its own `SKILL.md`. Use the instructions for your assistant
 and test with the [fictional evaluation projects](../../evals/).
+Include the [MIT License](../../LICENSE) when redistributing a skill.
 
 ## Codex CLI
 
@@ -29,13 +30,15 @@ a review trial. [Claude Code skill documentation](https://code.claude.com/docs/e
 
 ## Claude
 
-Create a ZIP with the skill folder at its root. Run the following commands
-from the Toolkit root.
+Create a ZIP with the skill folder at its root and the license inside the
+folder. Run the following commands from the Toolkit root.
 
 ```sh
 skill_name=codebase-orientation
 skill_export="$(mktemp -d)"
-(cd skills && zip "$skill_export/$skill_name.zip" "$skill_name/SKILL.md")
+mkdir -p "$skill_export/$skill_name"
+cp "skills/$skill_name/SKILL.md" LICENSE "$skill_export/$skill_name/"
+(cd "$skill_export" && zip "$skill_name.zip" "$skill_name/SKILL.md" "$skill_name/LICENSE")
 printf '%s\n' "$skill_export/$skill_name.zip"
 ```
 

@@ -91,3 +91,7 @@ La commande valide les métadonnées des skills, les cibles des liens Markdown
 locaux et les liens entre les README bilingues. Elle exécute aussi les tests
 unitaires du projet fictif. Le guide d’évaluation décrit les essais de
 comportement dans Codex.
+
+## Licence
+
+Le Toolkit est disponible sous [licence MIT](LICENSE).
