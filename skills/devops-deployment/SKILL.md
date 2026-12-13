@@ -20,6 +20,10 @@ environment and availability needs.
   constraint. Define the preflight, release checks, observable success
   criteria, and a stopping condition.
 
+Read [release evidence and
+recovery](references/release-evidence-and-recovery.md) for pipelines promoting
+artifacts between environments or rollouts that change shared data.
+
 ## Plan recovery before rollout
 
 State how to halt the rollout, return traffic or execution to the previous

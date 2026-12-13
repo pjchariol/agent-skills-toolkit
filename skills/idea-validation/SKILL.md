@@ -19,6 +19,10 @@ Start with the problem and the people who experience it.
   Consider adoption effort and feasibility where they affect the decision.
   Cite relevant evidence when available and qualify estimates.
 
+Read [demand and alternatives](references/demand-and-alternatives.md) for
+competitor research, uncertain adoption, or questions about what the available
+evidence establishes.
+
 ## Choose what to learn next
 
 1. Rank assumptions by the consequence of being wrong and the strength of

@@ -20,6 +20,10 @@ which machine, account, or environment is in scope.
   metadata, service access, or a previous target. Distinguish a proposed
   recovery method from one that has been verified.
 
+Read [configuration migrations](references/configuration-migrations.md) for
+dotfiles, symlink changes, or settings that may take effect in more than one
+context.
+
 ## Plan and verify the change
 
 Break the change into steps with an expected result and a check for each

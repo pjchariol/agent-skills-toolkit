@@ -21,6 +21,10 @@ Mark unconfirmed dates, responsibilities, and estimates.
   a mitigation or contingency. Preserve the agreed schedule and scope as a
   point of reference when they matter to stakeholders.
 
+Read [schedule and change control](references/schedule-and-change-control.md)
+when dependencies constrain the delivery date, resources are shared, or scope
+and deadlines conflict.
+
 ## Update the plan
 
 Compare actual progress with the baseline. Distinguish finished work from

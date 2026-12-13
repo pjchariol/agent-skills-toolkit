@@ -20,6 +20,9 @@ to achieve.
   and a realistic buffer. Respect any fixed time reserved for questions.
   Mark timings as estimates until a rehearsal measures them.
 
+Read [rehearsal and demo plans](references/rehearsal-and-demo.md) for judged
+talks, timed team handoffs, or demos that depend on live systems.
+
 ## Prepare delivery
 
 1. For a live demo, choose one representative scenario and identify its

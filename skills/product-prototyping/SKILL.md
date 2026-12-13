@@ -19,8 +19,13 @@ useful outcome in the intended setting.
   the trial. Use a threshold when the user supplies one or explain how to
   agree on it. Treat small pilot results as evidence for the next decision.
 - Keep scope tied to those conditions. Identify what must be real, what can
-  be simulated, and what is deferred. A simulation can test the interaction
-  it represents and leaves the real dependency's behavior unverified.
+  be simulated, and what is deferred. Exercise the mechanism the trial is
+  meant to validate. A simulation leaves the real dependency's behavior
+  unverified.
+
+Read [experiment design](references/experiment-design.md) when a trial uses
+simulated parts, spans several hypotheses, or informs a choice to discard or
+reuse the prototype.
 
 ## Plan delivery and interpret results
 

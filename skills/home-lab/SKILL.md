@@ -22,6 +22,10 @@ maintenance and downtime.
   failures each copy can survive and keep important copies on independent
   storage.
 
+Read [lab maintenance and restore](references/maintenance-and-restore.md) for
+changes that could break management access or for recovery across hosts,
+services, or storage.
+
 ## Prove recoverability
 
 Plan or perform an authorized restore to a separate location. Check that
