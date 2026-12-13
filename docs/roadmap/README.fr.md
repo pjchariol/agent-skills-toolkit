@@ -57,13 +57,23 @@ décrit le système à partir des éléments disponibles.
 L’[évaluation commune](../../evals/software-design/README.fr.md) vérifie le
 résultat de chaque skill sur une demande distincte.
 
+## Pilotes d’innovation et de gestion de projets
+
+[`idea-validation`](../../skills/idea-validation/SKILL.md) examine les
+éléments qui justifieraient de poursuivre une idée.
+[`product-prototyping`](../../skills/product-prototyping/SKILL.md) transforme
+une hypothèse en essai ciblé.
+[`project-management`](../../skills/project-management/SKILL.md) organise
+la livraison autour des engagements et des dépendances.
+L’[évaluation commune](../../evals/innovation-workflows/README.fr.md) compare
+ces tâches sur le même projet fictif.
+
 ## Autres pistes
 
 | Catégorie | Exemples à l’étude |
 | --- | --- |
 | Génie logiciel | Collaboration avec Git |
 | Systèmes et infrastructures | Configuration de systèmes, labos personnels et déploiement |
-| Innovation et gestion de projets | Validation d’idées, prototypage et planification de projets |
 | Carrière | Candidatures et entretiens techniques |
 | Recherche et prise de décision | Vérification des sources et comparaison structurée |
 | Intelligence artificielle | Conception de prompts, ingénierie des agents et évaluation de l’IA |

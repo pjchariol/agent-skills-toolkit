@@ -32,6 +32,9 @@ steps and compatibility status.
 | Software engineering | [`software-architecture`](skills/software-architecture/SKILL.md) | Compare design options and validate the decision against representative flows. | [Choose an architecture](evals/software-design/README.md#2-choose-an-architecture) |
 | Software engineering | [`technical-documentation`](skills/technical-documentation/SKILL.md) | Write guides grounded in the project's behavior and the reader's goal. | [Draft a quickstart](evals/software-design/README.md#3-draft-a-quickstart-from-evidence) |
 | Innovation and project management | [`presentation-preparation`](skills/presentation-preparation/SKILL.md) | Plan and rehearse a talk or demo around the audience and time limit. | [Short oral demo](evals/academic-workflows/README.md#3-prepare-a-short-oral-demo) |
+| Innovation and project management | [`idea-validation`](skills/idea-validation/SKILL.md) | Assess early evidence and choose which assumption to verify first. | [Validate an idea](evals/innovation-workflows/README.md#1-validate-an-idea) |
+| Innovation and project management | [`product-prototyping`](skills/product-prototyping/SKILL.md) | Scope a prototype around an assumption and define how to interpret its trial. | [Scope a prototype](evals/innovation-workflows/README.md#2-scope-a-prototype) |
+| Innovation and project management | [`project-management`](skills/project-management/SKILL.md) | Plan delivery around milestones, owners, dependencies, and risks. | [Plan delivery](evals/innovation-workflows/README.md#3-plan-delivery) |
 
 Each evaluation guide includes cases in French and English that can be
 replayed in Codex CLI.

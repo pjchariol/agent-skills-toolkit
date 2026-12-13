@@ -54,13 +54,23 @@ describes the system using the available evidence. The
 [shared evaluation](../../evals/software-design/README.md) checks how each
 skill handles a distinct request.
 
+## Innovation and project management pilots
+
+[`idea-validation`](../../skills/idea-validation/SKILL.md) examines the
+case for pursuing an idea.
+[`product-prototyping`](../../skills/product-prototyping/SKILL.md) turns an
+assumption into a scoped experiment.
+[`project-management`](../../skills/project-management/SKILL.md) organizes
+delivery around commitments and dependencies. The
+[shared evaluation](../../evals/innovation-workflows/README.md) compares
+those tasks on the same fictional project.
+
 ## Other candidates
 
 | Category | Examples under consideration |
 | --- | --- |
 | Software engineering | Git collaboration |
 | Systems and infrastructure | System configuration, home labs, and deployment |
-| Innovation and project management | Idea validation, prototyping, and project planning |
 | Career | Job applications and technical interviews |
 | Research and decision-making | Source verification and structured comparisons |
 | Artificial intelligence | Prompt design, agent engineering, and AI evaluation |

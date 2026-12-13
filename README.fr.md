@@ -32,6 +32,9 @@ Le [guide d’installation](docs/installation/README.fr.md) présente la marche
 | Génie logiciel | [`software-architecture`](skills/software-architecture/SKILL.md) | Comparer des options de conception et vérifier la décision sur des scénarios représentatifs. | [Choix d’architecture](evals/software-design/README.fr.md#2-choisir-une-architecture) |
 | Génie logiciel | [`technical-documentation`](skills/technical-documentation/SKILL.md) | Rédiger des guides fondés sur le comportement du projet et l’objectif du lecteur. | [Démarrage rapide](evals/software-design/README.fr.md#3-rédiger-un-démarrage-rapide-à-partir-des-preuves) |
 | Innovation et gestion de projets | [`presentation-preparation`](skills/presentation-preparation/SKILL.md) | Préparer et répéter un exposé ou une démo en fonction du public et du temps disponible. | [Courte démonstration orale](evals/academic-workflows/README.fr.md#3-préparer-une-courte-démonstration-orale) |
+| Innovation et gestion de projets | [`idea-validation`](skills/idea-validation/SKILL.md) | Examiner les premières preuves et choisir quelle hypothèse vérifier en priorité. | [Validation d’une idée](evals/innovation-workflows/README.fr.md#1-valider-une-idée) |
+| Innovation et gestion de projets | [`product-prototyping`](skills/product-prototyping/SKILL.md) | Cadrer un prototype autour d’une hypothèse et définir comment interpréter l’essai. | [Cadrage d’un prototype](evals/innovation-workflows/README.fr.md#2-cadrer-un-prototype) |
+| Innovation et gestion de projets | [`project-management`](skills/project-management/SKILL.md) | Planifier une livraison à partir des jalons, des responsabilités, des dépendances et des risques. | [Planification de la livraison](evals/innovation-workflows/README.fr.md#3-planifier-la-livraison) |
 
 Chaque guide d’évaluation propose des scénarios en français et en anglais
 qu’on peut rejouer dans Codex CLI.
