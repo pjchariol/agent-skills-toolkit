@@ -85,12 +85,21 @@ and identifies when the recommendation would change. Their
 [shared evaluation](../../evals/research-and-decisions/README.md) tests the
 two workflows with fictional cases.
 
+## Infrastructure pilots
+
+[`system-configuration`](../../skills/system-configuration/SKILL.md)
+plans a reversible configuration change.
+[`home-lab`](../../skills/home-lab/SKILL.md) covers local services and
+recoverability. [`devops-deployment`](../../skills/devops-deployment/SKILL.md)
+plans compatible application rollouts. Their
+[shared evaluation](../../evals/infrastructure-workflows/README.md)
+uses fictional environments to check each workflow.
+
 ## Other candidates
 
 | Category | Examples under consideration |
 | --- | --- |
 | Software engineering | Git collaboration |
-| Systems and infrastructure | System configuration, home labs, and deployment |
 | Artificial intelligence | Prompt design, agent engineering, and AI evaluation |
 | Finance | Personal budgeting and understanding investment concepts |
 | Personal organization | Planning and reviewing a personal workload |

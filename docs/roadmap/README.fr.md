@@ -88,12 +88,21 @@ options et précise le seuil de basculement d’une recommandation.
 Leur [évaluation commune](../../evals/research-and-decisions/README.fr.md)
 met les deux méthodes à l’épreuve sur des scénarios fictifs.
 
+## Pilotes pour les systèmes et les infrastructures
+
+[`system-configuration`](../../skills/system-configuration/SKILL.md)
+prépare des changements réversibles.
+[`home-lab`](../../skills/home-lab/SKILL.md) couvre les services locaux et
+leur restauration. [`devops-deployment`](../../skills/devops-deployment/SKILL.md)
+prépare des déploiements compatibles avec les versions existantes.
+Leur [évaluation commune](../../evals/infrastructure-workflows/README.fr.md)
+vérifie chaque méthode sur un environnement fictif.
+
 ## Autres pistes
 
 | Catégorie | Exemples à l’étude |
 | --- | --- |
 | Génie logiciel | Collaboration avec Git |
-| Systèmes et infrastructures | Configuration de systèmes, labos personnels et déploiement |
 | Intelligence artificielle | Conception de prompts, ingénierie des agents et évaluation de l’IA |
 | Finance | Budget personnel et compréhension des notions d’investissement |
 | Organisation personnelle | Planification et suivi de la charge de travail personnelle |
