@@ -110,6 +110,12 @@ design, AI workflows, financial planning, and personal organization. The
 [selected evaluation](../../evals/final-workflows/README.md) covers access
 controls, prompt and context boundaries, tool approvals, and budgeting.
 
+## Preparing the first release
+
+The [readiness evaluation](../../evals/release-readiness/README.md) records
+behavioral coverage and revisits two skills using real files from fictional
+workspaces.
+
 ## Possible extensions
 
 Network engineering is currently part of the home lab scope. AI fundamentals

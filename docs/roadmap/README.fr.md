@@ -115,6 +115,12 @@ et l’organisation personnelle. L’[évaluation ciblée](../../evals/final-wor
 porte sur les contrôles d’accès, le prompt et son contexte, les validations
 avant l’usage d’outils et le budget.
 
+## Préparer la première version
+
+L’[évaluation avant la première version](../../evals/release-readiness/README.fr.md)
+indique la couverture des essais et reprend deux scénarios sur des fichiers
+issus de projets fictifs.
+
 ## Extensions possibles
 
 Les besoins réseau font partie du périmètre des labos personnels. Les
